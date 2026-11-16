@@ -65,19 +65,19 @@
       }
     },
     "ZhuLinsen/daily_stock_analysis": {
-      "readme_sha": "25a84d3118cf13568b55018795bde570da0f1e74",
+      "readme_sha": "300b01f12764430edcc7005eaef5d1c2844a8ebe",
       "model": "deepseek-v4-pro",
-      "analyzed_at": "2026-06-28T13:12:51.434376+00:00",
+      "analyzed_at": "2026-11-16T02:42:46.794370+00:00",
       "analysis": {
-        "summary_zh": "LLM驱动的跨市场股票智能分析系统，支持自动报告与多平台推送。",
-        "application": "通过AI模型聚合多市场行情、新闻与舆情，生成包含评分、趋势、买卖点位的决策报告，并可定时推送到企业微信、Telegram等平台。",
+        "summary_zh": "LLM驱动的多市场股票智能分析系统，支持每日自动分析并推送决策仪表盘。",
+        "application": "聚合多市场行情、新闻和技术指标，通过AI生成决策报告，支持Web工作台、定时任务和多渠道推送。",
         "use_cases": [
-          "多市场自选股智能分析",
-          "AI生成投资决策报告",
-          "实时新闻与舆情监控",
-          "自动化多渠道推送"
+          "每日自动股票分析",
+          "多市场数据聚合",
+          "AI生成决策报告",
+          "多渠道消息推送"
         ],
-        "target_users": "个人投资者、交易员、金融分析师"
+        "target_users": "股票投资者和量化分析爱好者"
       }
     },
     "stablyai/orca": {
@@ -545,19 +545,19 @@
       }
     },
     "Graphify-Labs/graphify": {
-      "readme_sha": "28890cd3beb87686cbfc7bab4eba2996e518c5cc",
+      "readme_sha": "a313093aaa4a0b492ddd2db1ed36701144da6f96",
       "model": "deepseek-v4-pro",
-      "analyzed_at": "2026-11-09T02:36:32.693435+00:00",
+      "analyzed_at": "2026-11-16T02:43:02.520722+00:00",
       "analysis": {
-        "summary_zh": "将代码库和文档等转化为可查询的知识图谱，支持多种AI编码助手。",
-        "application": "通过AST解析代码，结合文档、SQL模式等构建知识图谱，提供查询和导航，替代传统搜索。",
+        "summary_zh": "将代码库及文档等转为可查询知识图谱",
+        "application": "AI编程助手技能，本地AST解析构建图谱，支持查询而非搜索",
         "use_cases": [
-          "代码理解和导航",
-          "知识图谱查询",
-          "AI助手集成",
-          "代码分析"
+          "代码理解",
+          "文档检索",
+          "依赖分析",
+          "概念导航"
         ],
-        "target_users": "AI编码助手用户和开发者"
+        "target_users": "使用AI编程助手的开发者"
       }
     },
     "synthetic-sciences/openscience": {
@@ -1552,19 +1552,19 @@
       }
     },
     "debpalash/VoiceStudio": {
-      "readme_sha": "923e9f09860936b13eda6be7bea5608c16470c3a",
+      "readme_sha": "5b336fbac18c4c3400089956d2cb2307ade2fb6d",
       "model": "deepseek-v4-pro",
-      "analyzed_at": "2026-11-09T02:36:28.441633+00:00",
+      "analyzed_at": "2026-11-16T02:42:56.201529+00:00",
       "analysis": {
-        "summary_zh": "本地运行的AI语音工作室，支持646种语言的克隆、配音等",
-        "application": "用于声音克隆、设计、视频配音、听写、转录及有声书制作，完全本地运行",
+        "summary_zh": "开源AI语音工作室，支持声音克隆、设计、配音、听写等。",
+        "application": "本地运行的声音处理工具，支持646种语言，用于克隆声音、生成语音、视频配音、听写和转录。",
         "use_cases": [
           "声音克隆",
+          "文本转语音",
           "视频配音",
-          "语音转录",
-          "有声书制作"
+          "语音转文字"
         ],
-        "target_users": "需要本地处理多种语音任务的开发者、创作者"
+        "target_users": "需要本地部署AI语音功能的开发者或内容创作者"
       }
     },
     "ChromeDevTools/chrome-devtools-mcp": {
@@ -2480,19 +2480,19 @@
       }
     },
     "milind-soni/OpenMausBot": {
-      "readme_sha": "ab96963faab0faf95623676109aca3933d06dccf",
+      "readme_sha": "0bb6bcbeeb262acf233227a5f78bff35a66b2924",
       "model": "deepseek-v4-pro",
-      "analyzed_at": "2026-11-09T02:36:14.800654+00:00",
+      "analyzed_at": "2026-11-16T02:42:49.629138+00:00",
       "analysis": {
-        "summary_zh": "开源Grok Bot替代品，在聊天应用中运行本地AI代理团队。",
-        "application": "提供类似Telegram的聊天界面，每个机器人为独立AI代理，可使用本地或云虚拟机及500+应用。",
+        "summary_zh": "开源Grok Bot替代品，在聊天应用中管理多个AI智能体",
+        "application": "本地优先的AI智能体管理聊天应用，机器人可运行Claude/Codex CLI，并用虚拟机执行任务",
         "use_cases": [
-          "管理多个AI代理",
-          "本地优先AI助手",
-          "自动化计算机操作",
-          "定制代理引擎"
+          "AI团队协作",
+          "本地智能体管理",
+          "自动化任务执行",
+          "多模型聊天"
         ],
-        "target_users": "需要本地运行和自定义AI代理的开发者与高级用户。"
+        "target_users": "希望自托管AI智能体并集成现有CLI的开发者"
       }
     },
     "vercel-labs/agent-browser": {
@@ -2512,35 +2512,35 @@
       }
     },
     "D4Vinci/Scrapling": {
-      "readme_sha": "08e2ce1680cfb4d17ac66737f4f5ec13a73368ce",
+      "readme_sha": "b7fb1d333673421a9d232e797f9f7e7506103f2f",
       "model": "deepseek-v4-pro",
-      "analyzed_at": "2026-11-09T02:36:24.672867+00:00",
+      "analyzed_at": "2026-11-16T02:43:05.275100+00:00",
       "analysis": {
-        "summary_zh": "现代网页抓取框架，支持快速请求、隐身浏览器和并发爬取。",
-        "application": "可从静态页面、JavaScript渲染站点及API提取数据，构建带会话、代理轮换和自动重试的爬虫。",
+        "summary_zh": "现代Web抓取框架，集成HTTP、隐身浏览器、解析与并发爬取。",
+        "application": "用于静态页面抓取、JavaScript渲染、网站交互及API数据提取，支持爬虫构建、代理轮换和重试。",
         "use_cases": [
-          "数据提取与采集",
+          "数据采集",
           "网站监控",
           "自动化测试",
-          "AI数据获取"
+          "AI数据准备"
         ],
         "target_users": "Python开发者、数据工程师、爬虫爱好者"
       }
     },
     "JuneYaooo/rea-video": {
-      "readme_sha": "6302d393b66988035be0c721cfbd7af04dd21f4e",
+      "readme_sha": "70b94f70603b126e260c7c39beed73cce71122b9",
       "model": "deepseek-v4-pro",
-      "analyzed_at": "2026-11-09T02:36:46.146207+00:00",
+      "analyzed_at": "2026-11-16T02:42:59.462515+00:00",
       "analysis": {
-        "summary_zh": "逆向分析视频，逐镜头判断实拍、AI生成或代码制作，并提供复刻方案。",
-        "application": "面向AI代理和创作者的视频解析工具，可生成镜头报告、复刻计划和证据提示。",
+        "summary_zh": "逆向分析视频制作方式的工具，逐镜头判断实拍、AI生成或代码并输出复刻指南。",
+        "application": "用于视频拆解与复刻，识别拍摄、AI或代码来源，输出VIDEO.md格式拆解报告和复刻方法。",
         "use_cases": [
-          "视频来源检测",
-          "AI视频复刻",
-          "镜头内容分析",
-          "多模态提示生成"
+          "视频来源鉴定",
+          "AI视频逆向提示词",
+          "镜头级拆解复刻",
+          "字幕与音效分析"
         ],
-        "target_users": "视频创作者、AI爱好者、技术研究者"
+        "target_users": "视频创作者、AI开发者、内容分析人员"
       }
     },
     "modelflare-ai/AnyModelBot": {
@@ -2557,6 +2557,70 @@
           "跨平台集成"
         ],
         "target_users": "需要本地运行、跨模型灵活使用的开发者与高级用户"
+      }
+    },
+    "google/elephant-goldfish-model": {
+      "readme_sha": "d570bc7dee8f29e09f243e6a6245976bb803da15",
+      "model": "deepseek-v4-pro",
+      "analyzed_at": "2026-11-16T02:42:52.979948+00:00",
+      "analysis": {
+        "summary_zh": "开源AI辅助软件设计插件，通过象与鱼模型分工完成规格设计。",
+        "application": "帮助开发者用AI助手协作设计软件规格，象（Elephant）起草，鱼（Goldfish）审查，用户决策。",
+        "use_cases": [
+          "软件规格设计",
+          "设计文档审查",
+          "代码漂移检测",
+          "头脑风暴"
+        ],
+        "target_users": "软件开发者、架构师、技术团队"
+      }
+    },
+    "sarpstar/cinecode": {
+      "readme_sha": "aef8f6ee4789ce1dcd1930f625e71e7ecb0fd725",
+      "model": "deepseek-v4-pro",
+      "analyzed_at": "2026-11-16T02:43:08.827633+00:00",
+      "analysis": {
+        "summary_zh": "AI编码代理生成视频的框架，将想法转为MP4。",
+        "application": "通过AI编码代理编写脚本、用代码构建每一帧、设计声音，输出完整视频文件。",
+        "use_cases": [
+          "制作代码生成的短片",
+          "生成YouTube长篇视频",
+          "创作广告和产品视频",
+          "制作音乐视频和社交媒体解释视频"
+        ],
+        "target_users": "视频创作者、开发者、营销人员"
+      }
+    },
+    "DIYgod/pinky": {
+      "readme_sha": "d04830d810757d02959cb8429e73fff64ed49a73",
+      "model": "deepseek-v4-pro",
+      "analyzed_at": "2026-11-16T02:43:13.298762+00:00",
+      "analysis": {
+        "summary_zh": "开源AI手机自动化工具，支持iOS和Android，通过MCP让AI代理操作手机并需用户批准关键操作。",
+        "application": "连接Claude Code等AI代理到手机，通过MCP控制手机执行任务，用户可实时监控、批准风险操作并接管控制。",
+        "use_cases": [
+          "AI自动化手机操作",
+          "安全审批和监控AI行为",
+          "远程控制手机执行任务",
+          "手机端独立运行AI任务"
+        ],
+        "target_users": "希望用AI自动化手机操作但需安全控制的开发者和技术用户"
+      }
+    },
+    "FrigadeHQ/yogurt": {
+      "readme_sha": "e65299e9df4eaa4c95382fa2145f77dc77cedefe",
+      "model": "deepseek-v4-pro",
+      "analyzed_at": "2026-11-16T02:43:16.423612+00:00",
+      "analysis": {
+        "summary_zh": "本地运行的AI会议记录工具，免费开源替代Granola。",
+        "application": "录制通话并本地转写、生成会议摘要，支持提问、搜索、导出，数据不离开电脑。",
+        "use_cases": [
+          "会议录音与转写",
+          "生成会议摘要",
+          "会议内容搜索",
+          "本地AI问答"
+        ],
+        "target_users": "注重隐私、需要会议记录的Mac/Windows/Linux用户"
       }
     }
   }
