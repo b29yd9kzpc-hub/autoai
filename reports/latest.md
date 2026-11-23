@@ -1,100 +1,121 @@
-# AI GitHub 周报｜2026-11-16
+# AI GitHub 周报｜2026-11-23
 
 口语任意｜编程语言任意｜GitHub Trending 本周榜
 
 ## 🔥 GitHub 官方本周 AI 应用榜
 
-1. [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser)
-   官网第 5 名｜本周 +4.2k ⭐｜总计 51.7k｜Rust｜AI Agent
-   中文简介：AI智能体浏览器自动化CLI，用快照与引用驱动网页操作。
-   应用说明：为AI智能体提供命令式浏览器控制，通过返回带引用的可达性树快照来执行点击、填写、导航等操作，状态在命令间保持。
-   典型用途：AI智能体网页交互、自动化网页测试、网页数据抓取、浏览器任务自动化
-   适合用户：开发AI智能体的工程师与自动化测试人员。
+1. [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills)
+   官网第 2 名｜本周 +2.7k ⭐｜总计 12.0k｜TypeScript｜AI 编程 / MCP 应用
+   中文简介：面向 Stitch MCP 的智能体技能库，遵循 Agent Skills 开放标准。
+   应用说明：为编码智能体提供设计、构建和实用技能，支持从代码/文本/图像生成或编辑 Stitch 设计，并提取设计系统。
+   典型用途：将前端代码转换为 Stitch 设计、从文本或图像生成新屏幕、提取和管理设计系统、编辑现有屏幕并创建设计变体
+   适合用户：使用 Stitch MCP 的编码智能体和开发者
 
-2. [ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis)
-   官网第 6 名｜本周 +4.5k ⭐｜总计 72.5k｜Python｜AI Agent
-   中文简介：LLM驱动的多市场股票智能分析系统，支持每日自动分析并推送决策仪表盘。
-   应用说明：聚合多市场行情、新闻和技术指标，通过AI生成决策报告，支持Web工作台、定时任务和多渠道推送。
-   典型用途：每日自动股票分析、多市场数据聚合、AI生成决策报告、多渠道消息推送
-   适合用户：股票投资者和量化分析爱好者
+2. [GoogleChrome/modern-web-guidance-src](https://github.com/GoogleChrome/modern-web-guidance-src)
+   官网第 3 名｜本周 +3.6k ⭐｜总计 10.3k｜TypeScript｜AI 编程
+   中文简介：面向编码代理的现代Web最佳实践指南源仓库，提供工具和文档。
+   应用说明：提供CLI工具，可搜索、检索指南并扫描遗留代码，将现代Web平台最佳实践注入编码代理的上下文中。
+   典型用途：编码代理技能安装、遗留代码扫描与现代化、Web最佳实践检索、开发工具集成
+   适合用户：希望提升编码代理生成现代Web代码能力的开发者。
 
-3. [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot)
-   官网第 8 名｜本周 +5.5k ⭐｜总计 23.5k｜TypeScript｜AI Agent
-   中文简介：开源Grok Bot替代品，在聊天应用中管理多个AI智能体
-   应用说明：本地优先的AI智能体管理聊天应用，机器人可运行Claude/Codex CLI，并用虚拟机执行任务
-   典型用途：AI团队协作、本地智能体管理、自动化任务执行、多模型聊天
-   适合用户：希望自托管AI智能体并集成现有CLI的开发者
+3. [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)
+   官网第 5 名｜本周 +4.7k ⭐｜总计 72.8k｜Python｜AI Agent
+   中文简介：跨平台AI代理搜索工具，汇总30天内Reddit、X、YouTube等平台的话题热度与观点。
+   应用说明：AI代理并行搜索多个平台，按真实用户参与度评分，并综合生成简短摘要，用于快速了解人物或话题最新动态。
+   典型用途：会前快速了解某人近期动态、跟踪AI领域每日最新讨论、调研市场舆情与公众意见、获取加密货币或事件的预测市场赔率
+   适合用户：需要跨平台舆情分析的商务人士、开发者和研究者。
 
-4. [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model)
-   官网第 9 名｜本周 +5.1k ⭐｜总计 19.8k｜Python｜AI Agent
-   中文简介：开源AI辅助软件设计插件，通过象与鱼模型分工完成规格设计。
-   应用说明：帮助开发者用AI助手协作设计软件规格，象（Elephant）起草，鱼（Goldfish）审查，用户决策。
-   典型用途：软件规格设计、设计文档审查、代码漂移检测、头脑风暴
-   适合用户：软件开发者、架构师、技术团队
+4. [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp)
+   官网第 6 名｜本周 +2.3k ⭐｜总计 58.9k｜TypeScript｜MCP 应用 / AI 编程
+   中文简介：Chrome DevTools 的 MCP 服务器，让编码代理控制和检查实时 Chrome 浏览器。
+   应用说明：作为 MCP 服务器和 CLI 工具，提供性能分析、网络请求调试、自动化操作等，支持编码代理进行深入的浏览器自动化与调试。
+   典型用途：性能轨迹录制与洞察、网络请求调试、浏览器截图与自动化、可访问性与内存泄漏审计
+   适合用户：使用 AI 编码代理进行浏览器调试与自动化的开发者
 
-5. [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills)
-   官网第 11 名｜本周 +3.9k ⭐｜总计 118.0k｜JavaScript｜AI 编程
-   中文简介：提供AI编程代理所需的工程技能集，覆盖开发全流程。
-   应用说明：以技能形式编码资深工程师的工作流、质量门禁和最佳实践，通过9个斜杠命令和25个技能指导AI代理完成规范、规划、构建、测试、评审和发布。
-   典型用途：规范产品需求、规划开发任务、执行测试驱动开发、代码审查与质量门禁
-   适合用户：AI编程代理及使用它们的开发者
+5. [tradermonty/claude-trading-skills](https://github.com/tradermonty/claude-trading-skills)
+   官网第 7 名｜本周 +2.6k ⭐｜总计 7.8k｜Python｜AI 编程
+   中文简介：面向个人投资者的Claude Code交易技能工具包
+   应用说明：提供市场分析、技术图表、筛选器和工作流，用于结构化交易决策、风险管理和日志记录。
+   典型用途：日常市场检查、每周投资组合回顾、波段交易机会筛选、交易日志与复盘
+   适合用户：时间有限的个人投资者，偏好长期与波段交易结合
+
+6. [ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui)
+   官网第 8 名｜本周 +3.6k ⭐｜总计 21.2k｜TypeScript｜AI Agent
+   中文简介：AG-UI：连接任意智能体与前端应用的开源事件协议
+   应用说明：定义智能体与用户界面的标准化双向事件流，支持流式输出、工具调用、共享状态等交互。
+   典型用途：前端应用集成AI智能体、多框架智能体统一接入、流式对话界面开发、人机协作工作流
+   适合用户：前端开发者、AI应用构建者
+
+7. [dream-num/univer](https://github.com/dream-num/univer)
+   官网第 12 名｜本周 +6.4k ⭐｜总计 31.3k｜TypeScript｜AI Agent
+   中文简介：Univer提供开源Office SDK，用于在产品中构建AI办公应用。
+   应用说明：支持电子表格、文档、演示文稿等的编辑、计算、协作和文件处理，可集成到应用中。
+   典型用途：电子表格编辑、文档协作、演示文稿制作、AI代理集成
+   适合用户：开发者或企业，需在应用中嵌入办公功能。
+
+8. [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill)
+   官网第 13 名｜本周 +3.7k ⭐｜总计 9.8k｜Python｜MCP 应用 / AI Agent
+   中文简介：为编程代理提供本地视频编辑工具，含42个FFmpeg工具和MCP服务器。
+   应用说明：使用本地FFmpeg，无需云服务或API密钥，供Claude Code、Cursor、Codex等编程代理进行视频剪辑、字幕、重画幅、响度标准化等操作。
+   典型用途：自动视频剪辑与重画幅、字幕生成与动画、响度标准化、平台导出
+   适合用户：使用编程代理的开发者与视频内容创作者。
 
 ## 🚀 AI 应用升星补充榜
 
-1. [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio)
-   本期 +6.3k ⭐（约 +6.3k/周）｜总计 111.4k｜Python｜语音 / 音频
-   中文简介：开源AI语音工作室，支持声音克隆、设计、配音、听写等。
-   应用说明：本地运行的声音处理工具，支持646种语言，用于克隆声音、生成语音、视频配音、听写和转录。
-   典型用途：声音克隆、文本转语音、视频配音、语音转文字
-   适合用户：需要本地部署AI语音功能的开发者或内容创作者
+1. [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go)
+   本期 +6.4k ⭐（约 +6.4k/周）｜总计 30.3k｜Dart｜AI Agent
+   中文简介：DeepSeek Harness 手机应用，支持本机运行和遥控电脑。
+   应用说明：在 Android 手机上运行 DeepSeek AI 助手，可直接本机执行任务，或远程控制电脑上的 DSH；带桌面宠物、插件系统和网页版。
+   典型用途：移动端 AI 编码、远程控制电脑执行 AI 任务、管理 DeepSeek 对话、使用 DSH 插件生态
+   适合用户：DeepSeek Harness 用户和 Android 开发者
 
-2. [JuneYaooo/rea-video](https://github.com/JuneYaooo/rea-video)
-   本期 +4.7k ⭐（约 +4.7k/周）｜总计 9.2k｜Python｜图像 / 视频
-   中文简介：逆向分析视频制作方式的工具，逐镜头判断实拍、AI生成或代码并输出复刻指南。
-   应用说明：用于视频拆解与复刻，识别拍摄、AI或代码来源，输出VIDEO.md格式拆解报告和复刻方法。
-   典型用途：视频来源鉴定、AI视频逆向提示词、镜头级拆解复刻、字幕与音效分析
-   适合用户：视频创作者、AI开发者、内容分析人员
+2. [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)
+   本期 +5.5k ⭐（约 +5.4k/周）｜总计 197.0k｜JavaScript｜AI Agent
+   中文简介：让AI代理像最懒的高级开发者一样思考，减少代码量。
+   应用说明：为AI编码代理提供技能，使其在任务中只编写必要代码，避免过度设计，从而减少代码行数、时间和成本。
+   典型用途：AI代理代码优化、减少代码冗余、降低开发成本、提高代码审查效率
+   适合用户：使用Claude Code等AI代理的开发者
 
-3. [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)
-   本期 +4.5k ⭐（约 +4.5k/周）｜总计 191.5k｜JavaScript｜AI Agent
-   中文简介：将AI代理塑造成最懒散资深开发者的技能包，倡导YAGNI原则。
-   应用说明：提供prompt工程规则和代理技能，使Claude等编码代理用最少代码完成任务，减少代码量、时间和成本。
-   典型用途：AI编码代理优化、LLM提示工程、减少无效代码、提升开发效率
-   适合用户：使用AI编码代理的开发者和团队
+3. [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio)
+   本期 +5.2k ⭐（约 +5.2k/周）｜总计 116.6k｜Python｜语音 / 音频
+   中文简介：VoiceStudio是本地AI语音工作室，支持声音克隆、设计、配音等。
+   应用说明：用于语音克隆、设计、视频配音、听写、转录及有声书制作，支持646种语言。
+   典型用途：语音克隆、视频配音、语音转录、有声书制作
+   适合用户：需要本地语音AI处理的内容创作者和开发者
 
 4. [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify)
-   本期 +3.9k ⭐（约 +3.9k/周）｜总计 148.5k｜Python｜RAG / 知识库
-   中文简介：将代码库及文档等转为可查询知识图谱
-   应用说明：AI编程助手技能，本地AST解析构建图谱，支持查询而非搜索
-   典型用途：代码理解、文档检索、依赖分析、概念导航
-   适合用户：使用AI编程助手的开发者
+   本期 +3.6k ⭐（约 +3.6k/周）｜总计 152.1k｜Python｜RAG / 知识库
+   中文简介：将代码库转换为可查询的知识图谱。
+   应用说明：解析代码及文档生成知识图谱，支持查询、依赖追踪，为AI编程助手提供上下文。
+   典型用途：代码理解、依赖分析、AI编程助手集成、知识图谱构建
+   适合用户：开发者、AI编程助手用户
 
-5. [D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling)
-   本期 +3.4k ⭐（约 +3.4k/周）｜总计 103.3k｜Python｜MCP 应用
-   中文简介：现代Web抓取框架，集成HTTP、隐身浏览器、解析与并发爬取。
-   应用说明：用于静态页面抓取、JavaScript渲染、网站交互及API数据提取，支持爬虫构建、代理轮换和重试。
-   典型用途：数据采集、网站监控、自动化测试、AI数据准备
-   适合用户：Python开发者、数据工程师、爬虫爱好者
+5. [simplexai-labs/linger](https://github.com/simplexai-labs/linger)
+   本期 +3.6k ⭐（约 +3.5k/周）｜总计 3.9k｜TypeScript｜本地 AI 客户端
+   中文简介：开源本地个人AI代理，在PC上运行Claude级模型。
+   应用说明：通过高效模型-工具协同设计，在普通电脑上运行125B模型，提供记忆、主动执行任务的个人AI助手。
+   典型用途：本地AI助手、任务自动化、个人数据管理、隐私保护AI
+   适合用户：注重隐私、希望本地运行AI的个人用户
 
 ## 🌱 近期新项目
 
-1. [sarpstar/cinecode](https://github.com/sarpstar/cinecode)
-   创建 12 天｜2.6k ⭐｜Python｜AI 编程
-   中文简介：AI编码代理生成视频的框架，将想法转为MP4。
-   应用说明：通过AI编码代理编写脚本、用代码构建每一帧、设计声音，输出完整视频文件。
-   典型用途：制作代码生成的短片、生成YouTube长篇视频、创作广告和产品视频、制作音乐视频和社交媒体解释视频
-   适合用户：视频创作者、开发者、营销人员
+1. [FrigadeHQ/yogurt](https://github.com/FrigadeHQ/yogurt)
+   创建 12 天｜3.0k ⭐｜TypeScript｜本地 AI 客户端
+   中文简介：Yogurt是一款本地运行的AI会议笔记应用，无会议机器人，免费开源。
+   应用说明：录制麦克风和系统音频，本地转写并总结会议，支持说话人识别、跨会议问答和MCP服务器。
+   典型用途：会议记录与摘要、隐私敏感会议、离线转录、知识管理
+   适合用户：注重隐私、需要会议笔记的个人和团队
 
-2. [DIYgod/pinky](https://github.com/DIYgod/pinky)
-   创建 9 天｜2.2k ⭐｜Go｜AI Agent / MCP 应用
-   中文简介：开源AI手机自动化工具，支持iOS和Android，通过MCP让AI代理操作手机并需用户批准关键操作。
-   应用说明：连接Claude Code等AI代理到手机，通过MCP控制手机执行任务，用户可实时监控、批准风险操作并接管控制。
-   典型用途：AI自动化手机操作、安全审批和监控AI行为、远程控制手机执行任务、手机端独立运行AI任务
-   适合用户：希望用AI自动化手机操作但需安全控制的开发者和技术用户
+2. [bookwjitchieni1986/blender-ai-mcp-addon](https://github.com/bookwjitchieni1986/blender-ai-mcp-addon)
+   创建 3 天｜2.8k ⭐｜未知｜MCP 应用
+   中文简介：Blender AI助手与MCP服务器插件，支持多AI模型和场景工具。
+   应用说明：在Blender中提供AI聊天、场景检查、物体创建、材质编辑、多代理工作流及MCP集成，实现自动化3D创作。
+   典型用途：AI辅助3D建模、自动化场景布置、多智能体任务协作、外部AI客户端连接Blender
+   适合用户：3D艺术家、技术美术、AI开发者
 
-3. [FrigadeHQ/yogurt](https://github.com/FrigadeHQ/yogurt)
-   创建 5 天｜1.7k ⭐｜TypeScript｜本地 AI 客户端
-   中文简介：本地运行的AI会议记录工具，免费开源替代Granola。
-   应用说明：录制通话并本地转写、生成会议摘要，支持提问、搜索、导出，数据不离开电脑。
-   典型用途：会议录音与转写、生成会议摘要、会议内容搜索、本地AI问答
-   适合用户：注重隐私、需要会议记录的Mac/Windows/Linux用户
+3. [XinaTian/MROffice](https://github.com/XinaTian/MROffice)
+   创建 12 天｜2.3k ⭐｜TypeScript｜AI Agent / MCP 应用
+   中文简介：MR Office 是开源 AI 办公套件，提供接近 Microsoft Office 的编辑器，运行于浏览器。
+   应用说明：支持编辑 Word、Excel、PowerPoint、PDF 等文件，内置 Copilot，提供 MCP 服务器供 AI 代理创建和编辑文件，可嵌入应用。
+   典型用途：在线文档编辑、AI 辅助办公、嵌入 Web 应用、AI 代理文件处理
+   适合用户：需要 AI 办公编辑器的开发者与企业用户
