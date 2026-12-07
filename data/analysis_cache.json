@@ -81,19 +81,19 @@
       }
     },
     "stablyai/orca": {
-      "readme_sha": "dc6b13791676eaf8b8896ba2896d34eb1139e701",
+      "readme_sha": "5cf54f1f85065ef1d58074211977e75cf77fa987",
       "model": "deepseek-v4-pro",
-      "analyzed_at": "2026-10-26T01:07:50.121066+00:00",
+      "analyzed_at": "2026-12-07T04:12:06.648772+00:00",
       "analysis": {
-        "summary_zh": "AI代理编排工具，支持并行运行多个编码代理。",
-        "application": "在桌面、移动及远程运行时运行多个AI编码代理，每个代理有独立工作树，支持统一跟踪管理。",
+        "summary_zh": "Orca是开源的AI代理IDE，可运行多个机器人并支持跨平台。",
+        "application": "在桌面、移动和远程运行环境中，通过自有订阅驱动Claude Code、Codex等AI代理，实现任务编排、代码审查与自动化。",
         "use_cases": [
-          "并行运行多个AI编码代理",
-          "从移动设备监控和控制代理",
-          "在远程服务器上运行代理",
-          "比较不同代理的代码结果"
+          "管理AI代理集群",
+          "自动化代码修复",
+          "远程任务编排",
+          "移动端监控代理"
         ],
-        "target_users": "需要高效管理多个AI编码代理的开发者"
+        "target_users": "开发者、DevOps团队、AI研究者"
       }
     },
     "Panniantong/Agent-Reach": {
@@ -1136,19 +1136,19 @@
       }
     },
     "cathrynlavery/diagram-design": {
-      "readme_sha": "974bba8513dba31a11581c6e111c7f7de26a3632",
+      "readme_sha": "1516918d8e5040d73135ee9f1efcc0942a0f66ab",
       "model": "deepseek-v4-pro",
-      "analyzed_at": "2026-10-19T01:06:42.767273+00:00",
+      "analyzed_at": "2026-12-07T04:12:12.711806+00:00",
       "analysis": {
-        "summary_zh": "为Claude Code、Codex等多款AI编码助手设计的图表生成技能，输出自包含HTML+SVG，无阴影，45种图型。",
-        "application": "作为Agent Skills插件安装到AI编码助手中，用自然语言生成编辑级图表，支持品牌样式定制、导入导出及45种图表类型。",
+        "summary_zh": "面向AI编程助手的图表设计技能，生成品牌化HTML+SVG图表",
+        "application": "通过自然语言指令让AI代理生成54种图表类型的自包含HTML+SVG文件，支持品牌定制、导入导出及多AI平台集成。",
         "use_cases": [
-          "生成架构图",
+          "架构图设计",
+          "序列图生成",
           "象限分析图",
-          "时序图",
-          "自动匹配品牌风格"
+          "品牌风格图表的自动化生成"
         ],
-        "target_users": "使用Claude Code、Cursor等AI编码助手的开发者和设计师"
+        "target_users": "使用Claude Code、Cursor等AI编程助手的开发者"
       }
     },
     "semantica-agi/semantica": {
@@ -2256,19 +2256,19 @@
       }
     },
     "lemomo-ai/lemo-opuscar": {
-      "readme_sha": "ba8ff031d31d92cd53146a1481b5a78a5676c3f8",
+      "readme_sha": "738eb10249d596d33153663f68095cf6061e5bac",
       "model": "deepseek-v4-pro",
-      "analyzed_at": "2026-10-26T01:08:09.017088+00:00",
+      "analyzed_at": "2026-12-07T04:12:27.930628+00:00",
       "analysis": {
-        "summary_zh": "一套代码生成影片风格的AI工具箱，含59种现成风格，由Claude Code驱动。",
-        "application": "通过Claude Code和提示词，用canvas/WebGL/ffmpeg/Three.js等代码生成短片，支持自定义风格、故事板和配音。",
+        "summary_zh": "面向编码智能体的影片风格工具箱，提供99种纯代码生成风格。",
+        "application": "为Claude Code等智能体提供影片风格提示与演示，通过代码生成短片，无需视频模型。",
         "use_cases": [
-          "AI短片制作",
-          "创意编码",
-          "风格化视频生成",
-          "教育演示"
+          "创意短片制作",
+          "广告片生成",
+          "音乐视频创作",
+          "产品发布视频"
         ],
-        "target_users": "使用Claude Code的创作者、AI视频爱好者"
+        "target_users": "使用Claude Code的开发者与创意工作者"
       }
     },
     "zhuyansen/new-term-radar": {
@@ -2416,19 +2416,19 @@
       }
     },
     "ccch1mneyyy/dsh-Go": {
-      "readme_sha": "f6ceb596e839b1fb05984846cdd8df0b90704444",
+      "readme_sha": "493b6ea24eaa454df99fc88cf940c7c7cd0e8cf5",
       "model": "deepseek-v4-pro",
-      "analyzed_at": "2026-11-30T04:09:12.094346+00:00",
+      "analyzed_at": "2026-12-07T04:12:24.664033+00:00",
       "analysis": {
-        "summary_zh": "DeepSeek Harness 的移动客户端，手机本机运行 AI 助手，也可遥控电脑。",
-        "application": "Android/iOS 应用，内置 Linux 环境免 Root 运行 DeepSeek，支持远程控制电脑、插话打断、原生与网页版切换、分享对话回放。",
+        "summary_zh": "DeepSeek Harness 的移动端应用，支持 Android 与 iOS。",
+        "application": "在手机上本地运行 AI 编码代理，并可远程控制电脑上的 DSH 会话。",
         "use_cases": [
-          "手机端运行 AI 编码助手",
+          "手机本地运行 AI 辅助编程",
           "远程控制电脑上的 DSH",
-          "移动办公与 AI 对话",
-          "分享对话回放与协作"
+          "与网页版切换同一对话",
+          "分享加密对话回放"
         ],
-        "target_users": "需要在手机或平板上使用 DeepSeek 的开发者、技术爱好者。"
+        "target_users": "需要在移动设备上使用 DeepSeek Harness 的开发者"
       }
     },
     "wangzan101/Mika": {
@@ -2624,19 +2624,19 @@
       }
     },
     "google-labs-code/stitch-skills": {
-      "readme_sha": "e04cc601676a772474a023ba30e7064e6cf23dab",
+      "readme_sha": "95ff2de416966107e224272a179deb689a60b51e",
       "model": "deepseek-v4-pro",
-      "analyzed_at": "2026-11-23T03:42:27.063183+00:00",
+      "analyzed_at": "2026-12-07T04:12:18.642977+00:00",
       "analysis": {
-        "summary_zh": "面向 Stitch MCP 的智能体技能库，遵循 Agent Skills 开放标准。",
-        "application": "为编码智能体提供设计、构建和实用技能，支持从代码/文本/图像生成或编辑 Stitch 设计，并提取设计系统。",
+        "summary_zh": "Google Stitch 设计技能库，兼容主流编程代理。",
+        "application": "为编程代理提供与 Stitch MCP 服务器配合的技能和插件，用于设计任务。",
         "use_cases": [
-          "将前端代码转换为 Stitch 设计",
-          "从文本或图像生成新屏幕",
-          "提取和管理设计系统",
-          "编辑现有屏幕并创建设计变体"
+          "设计任务自动化",
+          "代码到设计转换",
+          "Stitch 资源上传",
+          "多代理集成"
         ],
-        "target_users": "使用 Stitch MCP 的编码智能体和开发者"
+        "target_users": "使用 Stitch 和编程代理的设计开发者"
       }
     },
     "GoogleChrome/modern-web-guidance-src": {
@@ -2656,19 +2656,19 @@
       }
     },
     "mvanhorn/last30days-skill": {
-      "readme_sha": "5eb0da9b1e8c6c39c753f4d2cfa0c73eaeee511d",
+      "readme_sha": "3e6f52c2eb9152ab549c6faf926ed1fb8dbce9df",
       "model": "deepseek-v4-pro",
-      "analyzed_at": "2026-11-30T04:08:51.041750+00:00",
+      "analyzed_at": "2026-12-07T04:12:00.456334+00:00",
       "analysis": {
-        "summary_zh": "AI代理搜索工具，聚合多平台近30天内容并生成摘要。",
-        "application": "输入人物或主题，并行搜索Reddit、X、YouTube等平台，按用户互动评分并由AI综合成简报。",
+        "summary_zh": "智能社交搜索引擎代理技能，聚合多平台数据并按用户参与度评分。",
+        "application": "AI代理技能，可搜索Reddit、X、YouTube等15+平台，分析点赞、投票和真实资金数据，生成综合简报。",
         "use_cases": [
-          "会前调研",
-          "销售前背景调查",
-          "AI趋势追踪",
-          "出行前信息收集"
+          "会前调研人物或公司近况",
+          "追踪社交平台热点和舆情",
+          "市场情绪和预测分析",
+          "开发者和产品研究"
         ],
-        "target_users": "需要快速掌握最新动态的研究者和专业人士"
+        "target_users": "需快速获取多平台实时信息的研究者、分析师和开发者。"
       }
     },
     "tradermonty/claude-trading-skills": {
@@ -2800,19 +2800,19 @@
       }
     },
     "BaaRai/ARTEX": {
-      "readme_sha": "726ade5f1cada8e8f32ecd924092bb46af60eca5",
+      "readme_sha": "1389a8d943de1d8980715ee4406832a8f8e173fb",
       "model": "deepseek-v4-pro",
-      "analyzed_at": "2026-11-30T04:09:04.629770+00:00",
+      "analyzed_at": "2026-12-07T04:12:21.602461+00:00",
       "analysis": {
-        "summary_zh": "ARTEX 是一个自托管、AI 驱动的自主渗透测试系统，具有多智能体、可审计证据和模型无关特性。",
-        "application": "通过规划器分解目标、工作器执行真实工具并反馈结果，结合资产图和探索图记录测试过程，支持证据捕获和人工审批。",
+        "summary_zh": "自托管AI自主渗透测试平台，多智能体执行并用证据链记录发现，模型无关。",
+        "application": "规划器分解目标，工作器运行真实工具，结果写入资产与探索双图，发现附带请求响应证据，支持审批、预算等限制。",
         "use_cases": [
-          "自动化安全测试",
-          "漏洞挖掘与验证",
-          "红队行动",
-          "安全审计"
+          "红队演练",
+          "漏洞赏金测试",
+          "安全自动化评估",
+          "内部系统授权测试"
         ],
-        "target_users": "安全研究人员、渗透测试人员、红队成员"
+        "target_users": "安全团队与授权渗透测试人员。"
       }
     },
     "EL4CTEO/fast-anything": {
@@ -2861,6 +2861,102 @@
           "提升构建测试检查效率"
         ],
         "target_users": "使用Google Antigravity的开发者"
+      }
+    },
+    "zhouxiaoka/autoclip": {
+      "readme_sha": "b1820807993bd01496943ddd9a29083cd5b0742c",
+      "model": "deepseek-v4-pro",
+      "analyzed_at": "2026-12-07T04:12:03.414794+00:00",
+      "analysis": {
+        "summary_zh": "开源本地AI视频剪辑工具，替代OpusClip，一键将长视频剪成短视频。",
+        "application": "输入链接、本地视频或直播回放，自动识别精彩片段、跟踪说话人、生成字幕封面和文案，导出适配多平台。",
+        "use_cases": [
+          "播客剪辑",
+          "访谈剪辑",
+          "游戏直播剪辑",
+          "课程视频剪辑"
+        ],
+        "target_users": "内容创作者、播客主播、游戏主播、教育工作者"
+      }
+    },
+    "elementalsouls/Claude-BugHunter": {
+      "readme_sha": "7efb78c6e0b6aa5154e44d9713a13cf355fd5898",
+      "model": "deepseek-v4-pro",
+      "analyzed_at": "2026-12-07T04:12:09.815262+00:00",
+      "analysis": {
+        "summary_zh": "Claude代码漏洞狩猎技能包：85项技能、16个斜杠命令、681个披露报告模式，覆盖24类漏洞。",
+        "application": "为Claude Code提供漏洞狩猎与红队技能，含企业身份与基础设施攻击矩阵、测试方法论、报告模板及Burp MCP集成。",
+        "use_cases": [
+          "漏洞赏金狩猎",
+          "Web应用渗透测试",
+          "企业红队行动",
+          "安全培训与演练"
+        ],
+        "target_users": "漏洞赏金猎人、渗透测试人员、红队成员"
+      }
+    },
+    "yc-software/qm": {
+      "readme_sha": "0662630964035f166792176bdfc03be56bb5a708",
+      "model": "deepseek-v4-pro",
+      "analyzed_at": "2026-12-07T04:12:15.881992+00:00",
+      "analysis": {
+        "summary_zh": "面向团队的多玩家AI代理运行框架，支持Slack和Web，可在自有云运行。",
+        "application": "为团队提供隔离的AI工作区，支持协作、后台任务、内部应用，可自托管并选择模型。",
+        "use_cases": [
+          "内部知识搜索",
+          "构建内部应用",
+          "收件箱管理",
+          "代码仓库协作"
+        ],
+        "target_users": "需要协作AI助手的团队或企业开发者"
+      }
+    },
+    "wrong-nebula/forma": {
+      "readme_sha": "a132d3eeaedc4eec56abe89e08d8eed5f5a6af52",
+      "model": "deepseek-v4-pro",
+      "analyzed_at": "2026-12-07T04:12:30.972575+00:00",
+      "analysis": {
+        "summary_zh": "纯Rust重写的无头Blender替代，面向AI代理的3D建模引擎",
+        "application": "提供CLI、WASM和MCP服务器，支持3D建模、布尔运算、渲染和STEP导出等",
+        "use_cases": [
+          "AI代理3D建模",
+          "程序化CAD生成",
+          "自动化3D渲染",
+          "STEP文件导出"
+        ],
+        "target_users": "需要3D建模能力的AI代理和开发者"
+      }
+    },
+    "gary23w/f-ck_data_brokers": {
+      "readme_sha": "d49fb4e50cf8471c7337f7f8700023943567647f",
+      "model": "deepseek-v4-pro",
+      "analyzed_at": "2026-12-07T04:12:33.536976+00:00",
+      "analysis": {
+        "summary_zh": "自动化向数据经纪人发送删除和退出请求的免费开源Python脚本。",
+        "application": "生成并发送法律删除信函，处理数据经纪人回复，追踪沉默和拒绝的经纪人，帮助用户从数据经纪人处移除个人信息。",
+        "use_cases": [
+          "发送数据删除请求",
+          "处理数据经纪人回复",
+          "追踪未响应经纪人",
+          "生成投诉指引"
+        ],
+        "target_users": "希望从数据经纪人处移除个人信息的个人用户。"
+      }
+    },
+    "okimesem1983/blender-ai-mcp-addon": {
+      "readme_sha": "e3f2bfee23d17a5eac858bd66d624447dd7355d8",
+      "model": "deepseek-v4-pro",
+      "analyzed_at": "2026-12-07T04:12:36.210822+00:00",
+      "analysis": {
+        "summary_zh": "Blender AI 助手与 MCP 服务器插件，支持视觉聊天、场景工具和多智能体工作流。",
+        "application": "提供与 ChatGPT、Claude、Gemini、Ollama 等集成的视觉聊天工作区，可检查场景、创建物体、编辑材质、查找资产并执行多步工作流，内置 MCP 服务器供外部客户端连接。",
+        "use_cases": [
+          "场景检查与解释",
+          "产品展示场景搭建",
+          "物体批量编辑与排列",
+          "资产搜索与导入"
+        ],
+        "target_users": "3D 艺术家、技术艺术家、开发者"
       }
     }
   }
