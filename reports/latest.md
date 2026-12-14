@@ -1,97 +1,111 @@
-# AI GitHub 周报｜2026-12-07
+# AI GitHub 周报｜2026-12-14
 
 口语任意｜编程语言任意｜GitHub Trending 本周榜
 
 ## 🔥 GitHub 官方本周 AI 应用榜
 
-1. [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)
-   官网第 4 名｜本周 +4.2k ⭐｜总计 81.5k｜Python｜AI Agent
-   中文简介：智能社交搜索引擎代理技能，聚合多平台数据并按用户参与度评分。
-   应用说明：AI代理技能，可搜索Reddit、X、YouTube等15+平台，分析点赞、投票和真实资金数据，生成综合简报。
-   典型用途：会前调研人物或公司近况、追踪社交平台热点和舆情、市场情绪和预测分析、开发者和产品研究
-   适合用户：需快速获取多平台实时信息的研究者、分析师和开发者。
+1. [langbot-app/LangBot](https://github.com/langbot-app/LangBot)
+   官网第 3 名｜本周 +5.0k ⭐｜总计 24.6k｜Python｜AI Agent / RAG / 知识库
+   中文简介：LangBot是将AI助手集成到多个聊天平台的开源框架。
+   应用说明：部署AI机器人到Slack、Discord、Telegram、微信等平台，支持社区管理、团队协作、任务自动化和客户服务。
+   典型用途：社区问答与管理、团队知识搜索与总结、定时提醒与工作流自动化、客服FAQ解答
+   适合用户：社区运营者、开发团队、客服人员
 
-2. [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip)
-   官网第 5 名｜本周 +4.2k ⭐｜总计 22.7k｜Python｜MCP 应用 / AI Agent
-   中文简介：开源本地AI视频剪辑工具，替代OpusClip，一键将长视频剪成短视频。
-   应用说明：输入链接、本地视频或直播回放，自动识别精彩片段、跟踪说话人、生成字幕封面和文案，导出适配多平台。
-   典型用途：播客剪辑、访谈剪辑、游戏直播剪辑、课程视频剪辑
-   适合用户：内容创作者、播客主播、游戏主播、教育工作者
+2. [mksglu/context-mode](https://github.com/mksglu/context-mode)
+   官网第 4 名｜本周 +3.6k ⭐｜总计 39.8k｜JavaScript｜MCP 应用 / AI 编程
+   中文简介：免费本地插件，减少编码代理上下文窗口中的工具输出。
+   应用说明：通过本地沙盒和SQLite FTS5搜索，保留完整输出并将所需部分提供给AI代理，大幅减少上下文占用。
+   典型用途：减少编码代理上下文消耗、本地搜索工具输出、跨会话数据索引、离线运行
+   适合用户：使用Claude Code、Codex等编码代理的开发者
 
-3. [stablyai/orca](https://github.com/stablyai/orca)
-   官网第 6 名｜本周 +15.2k ⭐｜总计 160.9k｜TypeScript｜AI Agent / AI 编程
-   中文简介：Orca是开源的AI代理IDE，可运行多个机器人并支持跨平台。
-   应用说明：在桌面、移动和远程运行环境中，通过自有订阅驱动Claude Code、Codex等AI代理，实现任务编排、代码审查与自动化。
-   典型用途：管理AI代理集群、自动化代码修复、远程任务编排、移动端监控代理
-   适合用户：开发者、DevOps团队、AI研究者
+3. [koala73/worldmonitor](https://github.com/koala73/worldmonitor)
+   官网第 9 名｜本周 +2.3k ⭐｜总计 94.6k｜TypeScript｜MCP 应用
+   中文简介：开源实时全球情报仪表盘与API
+   应用说明：聚合新闻、地缘政治、基础设施的AI驱动态势感知平台，含REST API和MCP服务器
+   典型用途：地缘政治监控、冲突追踪、航运要道监测、市场与国别风险分析
+   适合用户：情报分析师、开发者、地缘政治研究者
 
-4. [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter)
-   官网第 8 名｜本周 +8.0k ⭐｜总计 36.0k｜Python｜AI 编程
-   中文简介：Claude代码漏洞狩猎技能包：85项技能、16个斜杠命令、681个披露报告模式，覆盖24类漏洞。
-   应用说明：为Claude Code提供漏洞狩猎与红队技能，含企业身份与基础设施攻击矩阵、测试方法论、报告模板及Burp MCP集成。
-   典型用途：漏洞赏金狩猎、Web应用渗透测试、企业红队行动、安全培训与演练
-   适合用户：漏洞赏金猎人、渗透测试人员、红队成员
+4. [stablyai/orca](https://github.com/stablyai/orca)
+   官网第 10 名｜本周 +19.8k ⭐｜总计 181.6k｜TypeScript｜AI Agent / AI 编程
+   中文简介：Orca是一个开源的AI代理IDE，可运行多个机器人，支持自定义订阅。
+   应用说明：在桌面、移动端和远程运行时运行AI机器人，用于修复bug、审查代码并管理代理工作流。
+   典型用途：Bug修复与PR生成、代码审查与注释、多代理任务编排、移动端远程协作
+   适合用户：开发者、技术团队、AI代理用户
 
-5. [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design)
-   官网第 10 名｜本周 +4.7k ⭐｜总计 80.0k｜HTML｜AI 编程
-   中文简介：面向AI编程助手的图表设计技能，生成品牌化HTML+SVG图表
-   应用说明：通过自然语言指令让AI代理生成54种图表类型的自包含HTML+SVG文件，支持品牌定制、导入导出及多AI平台集成。
-   典型用途：架构图设计、序列图生成、象限分析图、品牌风格图表的自动化生成
-   适合用户：使用Claude Code、Cursor等AI编程助手的开发者
+5. [PurpleDoubleD/locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored)
+   官网第 12 名｜本周 +3.4k ⭐｜总计 8.9k｜TypeScript｜本地 AI 客户端 / AI 编程
+   中文简介：一站式本地AI桌面应用，集成聊天、图像/视频生成与编码代理，免费开源。
+   应用说明：在本地电脑上运行AI模型，支持文字聊天、生成图片和视频，并提供编码代理辅助开发，无需云端即可使用。
+   典型用途：本地AI聊天问答、图像生成、视频生成、编码辅助
+   适合用户：希望无终端、无Docker使用本地AI的普通用户和开发者。
 
-6. [obra/superpowers](https://github.com/obra/superpowers)
-   官网第 11 名｜本周 +5.6k ⭐｜总计 334.0k｜Shell｜AI Agent
-   中文简介：面向编程代理的可组合技能框架与软件开发方法论
-   应用说明：为编码智能体提供技能与初始指令，使其自动进行需求澄清、规格设计、TDD实现和子代理驱动的开发流程
-   典型用途：自动化需求澄清与设计、子代理驱动的任务分解与执行、测试驱动开发(TDD)实施、多编码代理集成与扩展
-   适合用户：使用AI编码代理的开发者与团队
+6. [Infisical/infisical](https://github.com/Infisical/infisical)
+   官网第 13 名｜本周 +1.7k ⭐｜总计 34.1k｜TypeScript｜AI Agent
+   中文简介：开源安全基础设施平台，集中管理机密、证书、密钥和AI代理访问。
+   应用说明：用于应用机密和配置的集中存储、版本管理、轮换及扫描，防止泄露；同时管理证书和特权访问。
+   典型用途：应用机密集中管理、机密扫描与泄露防护、证书签发与自动续期、AI代理访问控制
+   适合用户：开发者、DevOps、安全团队、AI工程师
 
-7. [yc-software/qm](https://github.com/yc-software/qm)
-   官网第 12 名｜本周 +405 ⭐｜总计 16.4k｜TypeScript｜本地 AI 客户端
-   中文简介：面向团队的多玩家AI代理运行框架，支持Slack和Web，可在自有云运行。
-   应用说明：为团队提供隔离的AI工作区，支持协作、后台任务、内部应用，可自托管并选择模型。
-   典型用途：内部知识搜索、构建内部应用、收件箱管理、代码仓库协作
-   适合用户：需要协作AI助手的团队或企业开发者
+7. [unslothai/unsloth](https://github.com/unslothai/unsloth)
+   官网第 14 名｜本周 +2.4k ⭐｜总计 83.9k｜Python｜语音 / 音频 / 本地 AI 客户端
+   中文简介：本地UI运行与训练LLM及扩散模型，支持多硬件与格式。
+   应用说明：提供桌面应用运行、微调、部署多种AI模型，支持智能体、搜索、图像视频生成及API服务。
+   典型用途：本地运行与微调大语言模型、图像与视频生成、构建AI智能体与工具调用、部署OpenAI兼容API
+   适合用户：AI开发者、研究人员及需要本地模型部署的用户
 
-8. [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills)
-   官网第 15 名｜本周 +2.9k ⭐｜总计 17.0k｜TypeScript｜AI 编程 / MCP 应用
-   中文简介：Google Stitch 设计技能库，兼容主流编程代理。
-   应用说明：为编程代理提供与 Stitch MCP 服务器配合的技能和插件，用于设计任务。
-   典型用途：设计任务自动化、代码到设计转换、Stitch 资源上传、多代理集成
-   适合用户：使用 Stitch 和编程代理的设计开发者
+8. [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI)
+   官网第 15 名｜本周 +1.5k ⭐｜总计 33.4k｜JavaScript｜AI Agent / AI 编程
+   中文简介：将任意网站转为CLI，并用已登录Chrome为AI代理自动化浏览器操作。
+   应用说明：提供170+网站适配器和通用浏览器原语，支持导航、点击、填表、提取，供AI代理或开发者通过CLI使用。
+   典型用途：AI代理网页自动化、登录态浏览器操作、网站数据提取、自定义适配器开发
+   适合用户：AI代理开发者和自动化脚本工程师
+
+9. [hindsightai/hindsight](https://github.com/hindsightai/hindsight)
+   官网第 17 名｜本周 +7.7k ⭐｜总计 72.8k｜Python｜AI Agent
+   中文简介：面向智能体的记忆系统，让AI随时间学习。
+   应用说明：提供记忆服务，支持保留、回忆和反思，助智能体从交互中学习并提升长期记忆性能。
+   典型用途：对话式AI长期记忆、编码代理文档技能、企业级AI部署、基准测试评估
+   适合用户：AI开发者、企业、研究人员
+
+10. [tt-a1i/archify](https://github.com/tt-a1i/archify)
+   官网第 19 名｜本周 +5.3k ⭐｜总计 110.0k｜JavaScript｜AI Agent / AI 编程
+   中文简介：将想法、计划或代码库转化为交互式图表或单页答案的AI代理技能。
+   应用说明：支持10种图表类型、架构诊断、故事视频和PR走查，适用于Claude Code、Codex、Cursor等AI代理。
+   典型用途：代码库架构可视化、PR/MR走查、生成解释性单页答案、创建故事视频
+   适合用户：使用AI编程助手的开发者、架构师和技术团队
 
 ## 🚀 AI 应用升星补充榜
 
-1. [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX)
-   本期 +7.6k ⭐（约 +7.6k/周）｜总计 33.5k｜Go｜AI Agent
-   中文简介：自托管AI自主渗透测试平台，多智能体执行并用证据链记录发现，模型无关。
-   应用说明：规划器分解目标，工作器运行真实工具，结果写入资产与探索双图，发现附带请求响应证据，支持审批、预算等限制。
-   典型用途：红队演练、漏洞赏金测试、安全自动化评估、内部系统授权测试
-   适合用户：安全团队与授权渗透测试人员。
+1. [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go)
+   本期 +13.1k ⭐（约 +12.6k/周）｜总计 52.8k｜Dart｜AI Agent
+   中文简介：DeepSeek Harness 的移动客户端，支持 Android、iOS、鸿蒙，可在手机本地运行 AI 或遥控电脑。
+   应用说明：提供 DeepSeek AI 的移动界面，支持本机推理、远程控制电脑上的 DSH、对话管理和分享。
+   典型用途：移动端 AI 编程助手、远程控制电脑任务、对话管理与分享、跨设备同步使用
+   适合用户：需要在移动设备上使用 DeepSeek AI 的开发者与用户
 
-2. [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go)
-   本期 +5.0k ⭐（约 +5.0k/周）｜总计 39.7k｜Dart｜AI Agent
-   中文简介：DeepSeek Harness 的移动端应用，支持 Android 与 iOS。
-   应用说明：在手机上本地运行 AI 编码代理，并可远程控制电脑上的 DSH 会话。
-   典型用途：手机本地运行 AI 辅助编程、远程控制电脑上的 DSH、与网页版切换同一对话、分享加密对话回放
-   适合用户：需要在移动设备上使用 DeepSeek Harness 的开发者
+2. [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX)
+   本期 +7.3k ⭐（约 +7.1k/周）｜总计 40.9k｜Go｜AI Agent
+   中文简介：ARTEX 是一个自托管的 AI 自主渗透测试系统，支持多智能体、证据留存和模型无关。
+   应用说明：用于自动化安全测试，规划器分解目标，工作器执行真实工具，生成带证据的发现，支持人工审批和预算控制。
+   典型用途：自动化渗透测试、漏洞赏金、红队行动、安全自动化
+   适合用户：安全研究人员、红队成员、渗透测试人员
 
 3. [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)
-   本期 +4.5k ⭐（约 +4.5k/周）｜总计 206.1k｜JavaScript｜AI Agent
-   中文简介：让AI代理像最懒的高级开发者一样思考，减少代码量。
-   应用说明：为AI编码代理提供技能，使其在任务中只编写必要代码，避免过度设计，从而减少代码行数、时间和成本。
-   典型用途：AI代理代码优化、减少代码冗余、降低开发成本、提高代码审查效率
-   适合用户：使用Claude Code等AI代理的开发者
+   本期 +6.7k ⭐（约 +6.5k/周）｜总计 212.8k｜JavaScript｜AI Agent
+   中文简介：让AI代理像懒惰资深开发者一样精简代码的提示工程工具。
+   应用说明：通过注入规则使AI代理最小化代码输出，仅在必要时编写代码，同时保持验证和安全。
+   典型用途：代码精简、减少 token 消耗、提升开发效率、AI代理训练
+   适合用户：使用AI辅助开发的程序员
 
 4. [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)
-   本期 +3.9k ⭐（约 +3.9k/周）｜总计 96.7k｜TypeScript｜图像 / 视频
-   中文简介：开源AI视频编辑器，支持编辑、创作和重制视频，基于HTML渲染MP4。
-   应用说明：用HTML/CSS/JS编写动态内容，并渲染为MP4视频；适用于编辑素材、创建新视频或重制现有视频，支持AI代理集成。
-   典型用途：视频编辑、AI视频生成、HTML转视频、代理自动化视频制作
-   适合用户：视频创作者、开发者、AI代理用户
+   本期 +5.7k ⭐（约 +5.5k/周）｜总计 102.5k｜TypeScript｜图像 / 视频
+   中文简介：开源AI视频编辑器，用HTML渲染MP4
+   应用说明：用户或AI代理通过编写HTML、CSS、JavaScript来生成和编辑视频，支持智能修改如调整字幕、剪切和标题。
+   典型用途：AI代理视频生成、素材编辑与重制、网页转MP4渲染、无代码视频创作
+   适合用户：开发者、内容创作者、AI代理使用者
 
 5. [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar)
-   本期 +3.5k ⭐（约 +3.5k/周）｜总计 26.4k｜JavaScript｜图像 / 视频 / 语音 / 音频
+   本期 +3.2k ⭐（约 +3.1k/周）｜总计 29.6k｜JavaScript｜图像 / 视频 / 语音 / 音频
    中文简介：面向编码智能体的影片风格工具箱，提供99种纯代码生成风格。
    应用说明：为Claude Code等智能体提供影片风格提示与演示，通过代码生成短片，无需视频模型。
    典型用途：创意短片制作、广告片生成、音乐视频创作、产品发布视频
@@ -99,23 +113,23 @@
 
 ## 🌱 近期新项目
 
-1. [wrong-nebula/forma](https://github.com/wrong-nebula/forma)
-   创建 4 天｜11.5k ⭐｜Rust｜AI Agent
-   中文简介：纯Rust重写的无头Blender替代，面向AI代理的3D建模引擎
-   应用说明：提供CLI、WASM和MCP服务器，支持3D建模、布尔运算、渲染和STEP导出等
-   典型用途：AI代理3D建模、程序化CAD生成、自动化3D渲染、STEP文件导出
-   适合用户：需要3D建模能力的AI代理和开发者
+1. [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta)
+   创建 11 天｜25.0k ⭐｜Rust｜AI Agent
+   中文简介：纯Rust轻量3D建模引擎，面向AI代理，替代无头Blender
+   应用说明：提供声明式管道语言、布尔运算、渲染及MCP服务器，用于AI代理3D建模和网格生成。
+   典型用途：AI代理3D建模、CAD网格生成、布尔操作、GLB/STL/STEP转换
+   适合用户：AI开发者、需要轻量3D建模工具的自动化系统
 
-2. [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers)
-   创建 10 天｜4.8k ⭐｜Python｜MCP 应用
-   中文简介：自动化向数据经纪人发送删除和退出请求的免费开源Python脚本。
-   应用说明：生成并发送法律删除信函，处理数据经纪人回复，追踪沉默和拒绝的经纪人，帮助用户从数据经纪人处移除个人信息。
-   典型用途：发送数据删除请求、处理数据经纪人回复、追踪未响应经纪人、生成投诉指引
-   适合用户：希望从数据经纪人处移除个人信息的个人用户。
+2. [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai)
+   创建 3 天｜6.5k ⭐｜Python｜本地 AI 客户端
+   中文简介：一键部署本地无审查AI模型的命令行工具
+   应用说明：自动检测硬件，选择无审查模型，安装并调优Ollama，支持终端聊天
+   典型用途：本地私有AI聊天、无内容过滤的研究、离线模型部署、硬件适配模型选择
+   适合用户：需要隐私和自由聊天的技术用户
 
-3. [okimesem1983/blender-ai-mcp-addon](https://github.com/okimesem1983/blender-ai-mcp-addon)
-   创建 2 天｜1.6k ⭐｜未知｜MCP 应用
-   中文简介：Blender AI 助手与 MCP 服务器插件，支持视觉聊天、场景工具和多智能体工作流。
-   应用说明：提供与 ChatGPT、Claude、Gemini、Ollama 等集成的视觉聊天工作区，可检查场景、创建物体、编辑材质、查找资产并执行多步工作流，内置 MCP 服务器供外部客户端连接。
-   典型用途：场景检查与解释、产品展示场景搭建、物体批量编辑与排列、资产搜索与导入
-   适合用户：3D 艺术家、技术艺术家、开发者
+3. [Misakago/banana-live2d-studio](https://github.com/Misakago/banana-live2d-studio)
+   创建 4 天｜3.2k ⭐｜TypeScript｜AI Agent
+   中文简介：开源浏览器角色动画工作室，支持本地面部追踪和物理效果。
+   应用说明：基于WebGL2的Live2D风格动画创作工具，可用摄像头驱动虚拟角色表情，编辑物理参数并导出动画或离线卡片。
+   典型用途：VTuber虚拟形象制作、面部捕捉驱动动画、Live2D角色编辑、离线HTML卡片导出
+   适合用户：VTuber、动画师、虚拟角色创作者

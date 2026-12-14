@@ -81,19 +81,19 @@
       }
     },
     "stablyai/orca": {
-      "readme_sha": "5cf54f1f85065ef1d58074211977e75cf77fa987",
+      "readme_sha": "9b0b48f939c5a86ce493a88e2bf3f7c3172f99ba",
       "model": "deepseek-v4-pro",
-      "analyzed_at": "2026-12-07T04:12:06.648772+00:00",
+      "analyzed_at": "2026-12-14T10:40:41.159111+00:00",
       "analysis": {
-        "summary_zh": "Orca是开源的AI代理IDE，可运行多个机器人并支持跨平台。",
-        "application": "在桌面、移动和远程运行环境中，通过自有订阅驱动Claude Code、Codex等AI代理，实现任务编排、代码审查与自动化。",
+        "summary_zh": "Orca是一个开源的AI代理IDE，可运行多个机器人，支持自定义订阅。",
+        "application": "在桌面、移动端和远程运行时运行AI机器人，用于修复bug、审查代码并管理代理工作流。",
         "use_cases": [
-          "管理AI代理集群",
-          "自动化代码修复",
-          "远程任务编排",
-          "移动端监控代理"
+          "Bug修复与PR生成",
+          "代码审查与注释",
+          "多代理任务编排",
+          "移动端远程协作"
         ],
-        "target_users": "开发者、DevOps团队、AI研究者"
+        "target_users": "开发者、技术团队、AI代理用户"
       }
     },
     "Panniantong/Agent-Reach": {
@@ -161,19 +161,19 @@
       }
     },
     "DietrichGebert/ponytail": {
-      "readme_sha": "a7cedde0f1e3898cd498046fb2695b0989a65f52",
+      "readme_sha": "98890af2ef3d2bc9e960219dd826afaee3aaaddb",
       "model": "deepseek-v4-pro",
-      "analyzed_at": "2026-11-23T03:43:02.047982+00:00",
+      "analyzed_at": "2026-12-14T10:41:12.207663+00:00",
       "analysis": {
-        "summary_zh": "让AI代理像最懒的高级开发者一样思考，减少代码量。",
-        "application": "为AI编码代理提供技能，使其在任务中只编写必要代码，避免过度设计，从而减少代码行数、时间和成本。",
+        "summary_zh": "让AI代理像懒惰资深开发者一样精简代码的提示工程工具。",
+        "application": "通过注入规则使AI代理最小化代码输出，仅在必要时编写代码，同时保持验证和安全。",
         "use_cases": [
-          "AI代理代码优化",
-          "减少代码冗余",
-          "降低开发成本",
-          "提高代码审查效率"
+          "代码精简",
+          "减少 token 消耗",
+          "提升开发效率",
+          "AI代理训练"
         ],
-        "target_users": "使用Claude Code等AI代理的开发者"
+        "target_users": "使用AI辅助开发的程序员"
       }
     },
     "topoteretes/cognee": {
@@ -785,19 +785,19 @@
       }
     },
     "koala73/worldmonitor": {
-      "readme_sha": "285fbbf1b3093ff0074c74b84698e224215f3ce5",
+      "readme_sha": "31f6b899f0e05caaeea2d0d59db8290291a64b51",
       "model": "deepseek-v4-pro",
-      "analyzed_at": "2026-07-27T00:11:10.778501+00:00",
+      "analyzed_at": "2026-12-14T10:40:37.902533+00:00",
       "analysis": {
-        "summary_zh": "AI驱动的全球实时情报仪表盘，聚合新闻、地缘政治与基础设施监控，提供态势感知界面。",
-        "application": "整合500+新闻源、双地图引擎、国家不稳定指数、金融雷达等，支持本地AI与多平台桌面应用，用于全球态势监控与分析。",
+        "summary_zh": "开源实时全球情报仪表盘与API",
+        "application": "聚合新闻、地缘政治、基础设施的AI驱动态势感知平台，含REST API和MCP服务器",
         "use_cases": [
-          "实时新闻聚合与简报",
-          "地缘政治与军事动态监控",
-          "金融市场与商品追踪",
-          "基础设施与灾害关联分析"
+          "地缘政治监控",
+          "冲突追踪",
+          "航运要道监测",
+          "市场与国别风险分析"
         ],
-        "target_users": "分析师、决策者、安全与情报专业人员"
+        "target_users": "情报分析师、开发者、地缘政治研究者"
       }
     },
     "1jehuang/jcode": {
@@ -1216,19 +1216,19 @@
       }
     },
     "unslothai/unsloth": {
-      "readme_sha": "e6612278d0f090f8b049bb0f741a3245448e10fb",
+      "readme_sha": "7d3320e6f90f30f96bfdc31abe764683b10bee07",
       "model": "deepseek-v4-pro",
-      "analyzed_at": "2026-08-16T23:31:36.453061+00:00",
+      "analyzed_at": "2026-12-14T10:40:51.734859+00:00",
       "analysis": {
-        "summary_zh": "本地运行与训练LLM和扩散模型的桌面应用",
-        "application": "提供本地UI运行和微调LLM、扩散模型，支持多种模型和硬件，可远程访问。",
+        "summary_zh": "本地UI运行与训练LLM及扩散模型，支持多硬件与格式。",
+        "application": "提供桌面应用运行、微调、部署多种AI模型，支持智能体、搜索、图像视频生成及API服务。",
         "use_cases": [
-          "本地模型微调",
-          "AI代理集成",
-          "图像生成",
-          "多模型部署"
+          "本地运行与微调大语言模型",
+          "图像与视频生成",
+          "构建AI智能体与工具调用",
+          "部署OpenAI兼容API"
         ],
-        "target_users": "AI开发者、研究人员、本地模型爱好者"
+        "target_users": "AI开发者、研究人员及需要本地模型部署的用户"
       }
     },
     "AMAP-ML/LongHorizon-Harness": {
@@ -1648,19 +1648,19 @@
       }
     },
     "mksglu/context-mode": {
-      "readme_sha": "b796169524473691594af24995d21ca94027f7c7",
+      "readme_sha": "69f14950ddc581bd295a187664a99be819538d44",
       "model": "deepseek-v4-pro",
-      "analyzed_at": "2026-09-14T00:59:12.260046+00:00",
+      "analyzed_at": "2026-12-14T10:40:34.512306+00:00",
       "analysis": {
-        "summary_zh": "AI编码代理的上下文窗口优化工具，通过沙盒输出、会话记忆和路由降低上下文消耗。",
-        "application": "作为MCP服务器，压缩工具输出、持久化会话数据、强制执行跨17平台的代码化分析路由，以减少上下文占用。",
+        "summary_zh": "免费本地插件，减少编码代理上下文窗口中的工具输出。",
+        "application": "通过本地沙盒和SQLite FTS5搜索，保留完整输出并将所需部分提供给AI代理，大幅减少上下文占用。",
         "use_cases": [
-          "上下文窗口压缩",
-          "会话状态持久化",
-          "多平台AI代理路由",
-          "代码化分析"
+          "减少编码代理上下文消耗",
+          "本地搜索工具输出",
+          "跨会话数据索引",
+          "离线运行"
         ],
-        "target_users": "使用AI编码代理的开发者"
+        "target_users": "使用Claude Code、Codex等编码代理的开发者"
       }
     },
     "obra/superpowers": {
@@ -2224,19 +2224,19 @@
       }
     },
     "heygen-com/hyperframes": {
-      "readme_sha": "77016d98e924d47eb1e34e2faf75b25647da8d4c",
+      "readme_sha": "bbc3fff86abd69c2cde7e4256b9e8a8eb141a609",
       "model": "deepseek-v4-pro",
-      "analyzed_at": "2026-11-30T04:09:08.419252+00:00",
+      "analyzed_at": "2026-12-14T10:41:15.806156+00:00",
       "analysis": {
-        "summary_zh": "开源AI视频编辑器，支持编辑、创作和重制视频，基于HTML渲染MP4。",
-        "application": "用HTML/CSS/JS编写动态内容，并渲染为MP4视频；适用于编辑素材、创建新视频或重制现有视频，支持AI代理集成。",
+        "summary_zh": "开源AI视频编辑器，用HTML渲染MP4",
+        "application": "用户或AI代理通过编写HTML、CSS、JavaScript来生成和编辑视频，支持智能修改如调整字幕、剪切和标题。",
         "use_cases": [
-          "视频编辑",
-          "AI视频生成",
-          "HTML转视频",
-          "代理自动化视频制作"
+          "AI代理视频生成",
+          "素材编辑与重制",
+          "网页转MP4渲染",
+          "无代码视频创作"
         ],
-        "target_users": "视频创作者、开发者、AI代理用户"
+        "target_users": "开发者、内容创作者、AI代理使用者"
       }
     },
     "multica-ai/andrej-karpathy-skills": {
@@ -2416,19 +2416,19 @@
       }
     },
     "ccch1mneyyy/dsh-Go": {
-      "readme_sha": "493b6ea24eaa454df99fc88cf940c7c7cd0e8cf5",
+      "readme_sha": "3f07dd81cef8295d7413b1c1f047612e4203c9f3",
       "model": "deepseek-v4-pro",
-      "analyzed_at": "2026-12-07T04:12:24.664033+00:00",
+      "analyzed_at": "2026-12-14T10:41:05.789867+00:00",
       "analysis": {
-        "summary_zh": "DeepSeek Harness 的移动端应用，支持 Android 与 iOS。",
-        "application": "在手机上本地运行 AI 编码代理，并可远程控制电脑上的 DSH 会话。",
+        "summary_zh": "DeepSeek Harness 的移动客户端，支持 Android、iOS、鸿蒙，可在手机本地运行 AI 或遥控电脑。",
+        "application": "提供 DeepSeek AI 的移动界面，支持本机推理、远程控制电脑上的 DSH、对话管理和分享。",
         "use_cases": [
-          "手机本地运行 AI 辅助编程",
-          "远程控制电脑上的 DSH",
-          "与网页版切换同一对话",
-          "分享加密对话回放"
+          "移动端 AI 编程助手",
+          "远程控制电脑任务",
+          "对话管理与分享",
+          "跨设备同步使用"
         ],
-        "target_users": "需要在移动设备上使用 DeepSeek Harness 的开发者"
+        "target_users": "需要在移动设备上使用 DeepSeek AI 的开发者与用户"
       }
     },
     "wangzan101/Mika": {
@@ -2800,19 +2800,19 @@
       }
     },
     "BaaRai/ARTEX": {
-      "readme_sha": "1389a8d943de1d8980715ee4406832a8f8e173fb",
+      "readme_sha": "24d499c575526e23939e5c47afabca907a2bebb1",
       "model": "deepseek-v4-pro",
-      "analyzed_at": "2026-12-07T04:12:21.602461+00:00",
+      "analyzed_at": "2026-12-14T10:41:08.724535+00:00",
       "analysis": {
-        "summary_zh": "自托管AI自主渗透测试平台，多智能体执行并用证据链记录发现，模型无关。",
-        "application": "规划器分解目标，工作器运行真实工具，结果写入资产与探索双图，发现附带请求响应证据，支持审批、预算等限制。",
+        "summary_zh": "ARTEX 是一个自托管的 AI 自主渗透测试系统，支持多智能体、证据留存和模型无关。",
+        "application": "用于自动化安全测试，规划器分解目标，工作器执行真实工具，生成带证据的发现，支持人工审批和预算控制。",
         "use_cases": [
-          "红队演练",
-          "漏洞赏金测试",
-          "安全自动化评估",
-          "内部系统授权测试"
+          "自动化渗透测试",
+          "漏洞赏金",
+          "红队行动",
+          "安全自动化"
         ],
-        "target_users": "安全团队与授权渗透测试人员。"
+        "target_users": "安全研究人员、红队成员、渗透测试人员"
       }
     },
     "EL4CTEO/fast-anything": {
@@ -2957,6 +2957,150 @@
           "资产搜索与导入"
         ],
         "target_users": "3D 艺术家、技术艺术家、开发者"
+      }
+    },
+    "langbot-app/LangBot": {
+      "readme_sha": "286629ab69bbaabac780f36566e982919671a2c1",
+      "model": "deepseek-v4-pro",
+      "analyzed_at": "2026-12-14T10:40:30.685020+00:00",
+      "analysis": {
+        "summary_zh": "LangBot是将AI助手集成到多个聊天平台的开源框架。",
+        "application": "部署AI机器人到Slack、Discord、Telegram、微信等平台，支持社区管理、团队协作、任务自动化和客户服务。",
+        "use_cases": [
+          "社区问答与管理",
+          "团队知识搜索与总结",
+          "定时提醒与工作流自动化",
+          "客服FAQ解答"
+        ],
+        "target_users": "社区运营者、开发团队、客服人员"
+      }
+    },
+    "PurpleDoubleD/locally-uncensored": {
+      "readme_sha": "61958bf0acb36c84caa63cfe114bcd374b6d1e1e",
+      "model": "deepseek-v4-pro",
+      "analyzed_at": "2026-12-14T10:40:44.682626+00:00",
+      "analysis": {
+        "summary_zh": "一站式本地AI桌面应用，集成聊天、图像/视频生成与编码代理，免费开源。",
+        "application": "在本地电脑上运行AI模型，支持文字聊天、生成图片和视频，并提供编码代理辅助开发，无需云端即可使用。",
+        "use_cases": [
+          "本地AI聊天问答",
+          "图像生成",
+          "视频生成",
+          "编码辅助"
+        ],
+        "target_users": "希望无终端、无Docker使用本地AI的普通用户和开发者。"
+      }
+    },
+    "Infisical/infisical": {
+      "readme_sha": "a35a3d0ab31ae75a85e75e19e8c5e941c196212e",
+      "model": "deepseek-v4-pro",
+      "analyzed_at": "2026-12-14T10:40:48.228038+00:00",
+      "analysis": {
+        "summary_zh": "开源安全基础设施平台，集中管理机密、证书、密钥和AI代理访问。",
+        "application": "用于应用机密和配置的集中存储、版本管理、轮换及扫描，防止泄露；同时管理证书和特权访问。",
+        "use_cases": [
+          "应用机密集中管理",
+          "机密扫描与泄露防护",
+          "证书签发与自动续期",
+          "AI代理访问控制"
+        ],
+        "target_users": "开发者、DevOps、安全团队、AI工程师"
+      }
+    },
+    "jackwener/OpenCLI": {
+      "readme_sha": "c19dc5cff013c0c9144ed01f77891fda0dac9444",
+      "model": "deepseek-v4-pro",
+      "analyzed_at": "2026-12-14T10:40:55.150052+00:00",
+      "analysis": {
+        "summary_zh": "将任意网站转为CLI，并用已登录Chrome为AI代理自动化浏览器操作。",
+        "application": "提供170+网站适配器和通用浏览器原语，支持导航、点击、填表、提取，供AI代理或开发者通过CLI使用。",
+        "use_cases": [
+          "AI代理网页自动化",
+          "登录态浏览器操作",
+          "网站数据提取",
+          "自定义适配器开发"
+        ],
+        "target_users": "AI代理开发者和自动化脚本工程师"
+      }
+    },
+    "hindsightai/hindsight": {
+      "readme_sha": "2f7a33856ca20af2883c34090ba591b0c9169352",
+      "model": "deepseek-v4-pro",
+      "analyzed_at": "2026-12-14T10:40:58.667509+00:00",
+      "analysis": {
+        "summary_zh": "面向智能体的记忆系统，让AI随时间学习。",
+        "application": "提供记忆服务，支持保留、回忆和反思，助智能体从交互中学习并提升长期记忆性能。",
+        "use_cases": [
+          "对话式AI长期记忆",
+          "编码代理文档技能",
+          "企业级AI部署",
+          "基准测试评估"
+        ],
+        "target_users": "AI开发者、企业、研究人员"
+      }
+    },
+    "tt-a1i/archify": {
+      "readme_sha": "aff3d186b5924aca3e5fcc7b53de598f79c848bf",
+      "model": "deepseek-v4-pro",
+      "analyzed_at": "2026-12-14T10:41:02.605168+00:00",
+      "analysis": {
+        "summary_zh": "将想法、计划或代码库转化为交互式图表或单页答案的AI代理技能。",
+        "application": "支持10种图表类型、架构诊断、故事视频和PR走查，适用于Claude Code、Codex、Cursor等AI代理。",
+        "use_cases": [
+          "代码库架构可视化",
+          "PR/MR走查",
+          "生成解释性单页答案",
+          "创建故事视频"
+        ],
+        "target_users": "使用AI编程助手的开发者、架构师和技术团队"
+      }
+    },
+    "wrong-nebula/sculta": {
+      "readme_sha": "eaae8f3ed45f620eeda63798e7efb1426546db4c",
+      "model": "deepseek-v4-pro",
+      "analyzed_at": "2026-12-14T10:41:19.683379+00:00",
+      "analysis": {
+        "summary_zh": "纯Rust轻量3D建模引擎，面向AI代理，替代无头Blender",
+        "application": "提供声明式管道语言、布尔运算、渲染及MCP服务器，用于AI代理3D建模和网格生成。",
+        "use_cases": [
+          "AI代理3D建模",
+          "CAD网格生成",
+          "布尔操作",
+          "GLB/STL/STEP转换"
+        ],
+        "target_users": "AI开发者、需要轻量3D建模工具的自动化系统"
+      }
+    },
+    "51bodila/all-uncensored-ai": {
+      "readme_sha": "c0cdadb803858767055acc7cd2cfed9f13c7f3b3",
+      "model": "deepseek-v4-pro",
+      "analyzed_at": "2026-12-14T10:41:22.919005+00:00",
+      "analysis": {
+        "summary_zh": "一键部署本地无审查AI模型的命令行工具",
+        "application": "自动检测硬件，选择无审查模型，安装并调优Ollama，支持终端聊天",
+        "use_cases": [
+          "本地私有AI聊天",
+          "无内容过滤的研究",
+          "离线模型部署",
+          "硬件适配模型选择"
+        ],
+        "target_users": "需要隐私和自由聊天的技术用户"
+      }
+    },
+    "Misakago/banana-live2d-studio": {
+      "readme_sha": "b7a90cf39f0b443701568dcad21b1587f9cebd61",
+      "model": "deepseek-v4-pro",
+      "analyzed_at": "2026-12-14T10:41:26.190204+00:00",
+      "analysis": {
+        "summary_zh": "开源浏览器角色动画工作室，支持本地面部追踪和物理效果。",
+        "application": "基于WebGL2的Live2D风格动画创作工具，可用摄像头驱动虚拟角色表情，编辑物理参数并导出动画或离线卡片。",
+        "use_cases": [
+          "VTuber虚拟形象制作",
+          "面部捕捉驱动动画",
+          "Live2D角色编辑",
+          "离线HTML卡片导出"
+        ],
+        "target_users": "VTuber、动画师、虚拟角色创作者"
       }
     }
   }
