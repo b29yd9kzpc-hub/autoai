@@ -81,19 +81,19 @@
       }
     },
     "stablyai/orca": {
-      "readme_sha": "9b0b48f939c5a86ce493a88e2bf3f7c3172f99ba",
+      "readme_sha": "a59c00d26159ae000a53302b39a9be57a59cbfcd",
       "model": "deepseek-v4-pro",
-      "analyzed_at": "2026-12-14T10:40:41.159111+00:00",
+      "analyzed_at": "2026-12-21T02:00:31.006699+00:00",
       "analysis": {
-        "summary_zh": "Orca是一个开源的AI代理IDE，可运行多个机器人，支持自定义订阅。",
-        "application": "在桌面、移动端和远程运行时运行AI机器人，用于修复bug、审查代码并管理代理工作流。",
+        "summary_zh": "Orca 是一个开源的 AI 代理 IDE，用于运行和管理多个机器人。",
+        "application": "支持在桌面、移动和远程环境中使用自有订阅（如 Claude Code、Grok 等）运行机器人，可编排代理、审查输出并随时随地工作。",
         "use_cases": [
-          "Bug修复与PR生成",
-          "代码审查与注释",
-          "多代理任务编排",
-          "移动端远程协作"
+          "自动修复 bug 并创建 PR",
+          "编排多个 AI 代理协作",
+          "远程运行代理任务",
+          "移动端监控和交互"
         ],
-        "target_users": "开发者、技术团队、AI代理用户"
+        "target_users": "需要高效管理 AI 代理的开发者与团队。"
       }
     },
     "Panniantong/Agent-Reach": {
@@ -161,19 +161,19 @@
       }
     },
     "DietrichGebert/ponytail": {
-      "readme_sha": "98890af2ef3d2bc9e960219dd826afaee3aaaddb",
+      "readme_sha": "4df5632b4a071f1148c5967deb75a5d722584f5f",
       "model": "deepseek-v4-pro",
-      "analyzed_at": "2026-12-14T10:41:12.207663+00:00",
+      "analyzed_at": "2026-12-21T02:00:41.490081+00:00",
       "analysis": {
-        "summary_zh": "让AI代理像懒惰资深开发者一样精简代码的提示工程工具。",
-        "application": "通过注入规则使AI代理最小化代码输出，仅在必要时编写代码，同时保持验证和安全。",
+        "summary_zh": "Ponytail 让AI代理像资深懒程序员一样，用最少代码完成任务。",
+        "application": "为AI编码代理提供技能/规则，促使其编写最必要且不牺牲验证和安全的代码。",
         "use_cases": [
-          "代码精简",
-          "减少 token 消耗",
-          "提升开发效率",
-          "AI代理训练"
+          "AI辅助代码生成",
+          "Claude Code插件",
+          "Cursor规则",
+          "提示工程"
         ],
-        "target_users": "使用AI辅助开发的程序员"
+        "target_users": "使用AI编码代理的开发者"
       }
     },
     "topoteretes/cognee": {
@@ -209,19 +209,19 @@
       }
     },
     "NousResearch/hermes-agent": {
-      "readme_sha": "c05112266746ff99a3326a62c38c33fbc08ecd23",
+      "readme_sha": "31c3b57eaa05bc2944e0351dce9326e62451579d",
       "model": "deepseek-v4-pro",
-      "analyzed_at": "2026-08-16T23:31:45.638083+00:00",
+      "analyzed_at": "2026-12-21T02:00:23.711475+00:00",
       "analysis": {
-        "summary_zh": "可自我改进的AI代理，具备学习循环与多平台支持。",
-        "application": "提供终端界面、多平台消息集成、技能自建与记忆系统，支持计划任务和并行子代理。",
+        "summary_zh": "Hermes Agent 是 Nous Research 开发的自改进 AI 智能体，支持多平台与多种模型。",
+        "application": "可在终端、桌面或移动端使用，通过记忆、技能创建和定时自动化执行复杂任务，支持多种大模型和消息平台。",
         "use_cases": [
           "个人助理",
-          "自动化任务",
-          "研究辅助",
-          "跨平台交互"
+          "任务自动化",
+          "跨平台对话",
+          "智能体研究与训练"
         ],
-        "target_users": "开发者、研究人员及需要自动化任务的高级用户。"
+        "target_users": "需要个性化 AI 助手的技术用户和研究人员"
       }
     },
     "HKUDS/Vibe-Trading": {
@@ -1552,19 +1552,19 @@
       }
     },
     "debpalash/VoiceStudio": {
-      "readme_sha": "c528f3e802d8518350fc64a1e71793b0152f87be",
+      "readme_sha": "4a5bba2cdce69ad77f84e5c7dc088a2baaef6b45",
       "model": "deepseek-v4-pro",
-      "analyzed_at": "2026-11-30T04:09:14.787915+00:00",
+      "analyzed_at": "2026-12-21T02:00:44.485867+00:00",
       "analysis": {
-        "summary_zh": "本地优先的开源AI语音工作室，支持语音克隆、配音、转录等。",
-        "application": "在本地设备上运行语音克隆、设计、配音、听写、转录和有声书制作，支持646种语言。",
+        "summary_zh": "VoiceStudio是本地运行的开源AI语音工作室，支持克隆、配音、转写等。",
+        "application": "提供语音克隆、语音设计、视频配音、听写、转录及有声书制作，支持646种语言，完全本地运行。",
         "use_cases": [
           "语音克隆",
           "视频配音",
-          "语音转录",
+          "语音转文字",
           "有声书制作"
         ],
-        "target_users": "需要本地处理语音的开发者、内容创作者和研究人员。"
+        "target_users": "需要本地AI语音处理的内容创作者和开发者"
       }
     },
     "ChromeDevTools/chrome-devtools-mcp": {
@@ -1648,17 +1648,17 @@
       }
     },
     "mksglu/context-mode": {
-      "readme_sha": "69f14950ddc581bd295a187664a99be819538d44",
+      "readme_sha": "6bf1b8155bf6f9e454cbc2cd6ad2edb10e562844",
       "model": "deepseek-v4-pro",
-      "analyzed_at": "2026-12-14T10:40:34.512306+00:00",
+      "analyzed_at": "2026-12-21T02:00:17.027193+00:00",
       "analysis": {
-        "summary_zh": "免费本地插件，减少编码代理上下文窗口中的工具输出。",
-        "application": "通过本地沙盒和SQLite FTS5搜索，保留完整输出并将所需部分提供给AI代理，大幅减少上下文占用。",
+        "summary_zh": "免费的本地插件，减少编码代理上下文窗口中的工具输出",
+        "application": "在本地沙箱运行工具，输出存入SQLite索引，代理按需查询，大幅减少上下文占用",
         "use_cases": [
-          "减少编码代理上下文消耗",
-          "本地搜索工具输出",
-          "跨会话数据索引",
-          "离线运行"
+          "减少上下文窗口消耗",
+          "本地沙箱执行工具",
+          "SQLite全文搜索输出",
+          "多编码代理兼容"
         ],
         "target_users": "使用Claude Code、Codex等编码代理的开发者"
       }
@@ -2416,19 +2416,19 @@
       }
     },
     "ccch1mneyyy/dsh-Go": {
-      "readme_sha": "3f07dd81cef8295d7413b1c1f047612e4203c9f3",
+      "readme_sha": "bf06a337f991217e0e44a19d21fa1902eb8d7827",
       "model": "deepseek-v4-pro",
-      "analyzed_at": "2026-12-14T10:41:05.789867+00:00",
+      "analyzed_at": "2026-12-21T02:00:34.692514+00:00",
       "analysis": {
-        "summary_zh": "DeepSeek Harness 的移动客户端，支持 Android、iOS、鸿蒙，可在手机本地运行 AI 或遥控电脑。",
-        "application": "提供 DeepSeek AI 的移动界面，支持本机推理、远程控制电脑上的 DSH、对话管理和分享。",
+        "summary_zh": "DeepSeek Harness手机客户端，支持多智能体与跨设备控制。",
+        "application": "在手机或桌面端管理DeepSeek Harness及Claude Code等智能体，支持本地运行、SSH遥控电脑、多代理协作。",
         "use_cases": [
-          "移动端 AI 编程助手",
-          "远程控制电脑任务",
-          "对话管理与分享",
-          "跨设备同步使用"
+          "移动编码代理",
+          "跨设备智能体协作",
+          "远程SSH控制电脑",
+          "多AI代理集成聊天"
         ],
-        "target_users": "需要在移动设备上使用 DeepSeek AI 的开发者与用户"
+        "target_users": "开发者、AI爱好者、需要远程编程的用户。"
       }
     },
     "wangzan101/Mika": {
@@ -2800,19 +2800,19 @@
       }
     },
     "BaaRai/ARTEX": {
-      "readme_sha": "24d499c575526e23939e5c47afabca907a2bebb1",
+      "readme_sha": "612e9b8678bbd33acc26c7fc2ef5ffb4299205cf",
       "model": "deepseek-v4-pro",
-      "analyzed_at": "2026-12-14T10:41:08.724535+00:00",
+      "analyzed_at": "2026-12-21T02:00:38.780133+00:00",
       "analysis": {
-        "summary_zh": "ARTEX 是一个自托管的 AI 自主渗透测试系统，支持多智能体、证据留存和模型无关。",
-        "application": "用于自动化安全测试，规划器分解目标，工作器执行真实工具，生成带证据的发现，支持人工审批和预算控制。",
+        "summary_zh": "AI 自主渗透测试系统，自托管、模型无关，证据链发现。",
+        "application": "通过多智能体规划与执行真实渗透测试工具，自动探索目标、生成带证据的发现，并支持人机审批和预算控制。",
         "use_cases": [
-          "自动化渗透测试",
-          "漏洞赏金",
-          "红队行动",
-          "安全自动化"
+          "自动化安全评估",
+          "红队演练",
+          "漏洞赏金辅助",
+          "内部渗透测试"
         ],
-        "target_users": "安全研究人员、红队成员、渗透测试人员"
+        "target_users": "安全团队、渗透测试人员、红队成员"
       }
     },
     "EL4CTEO/fast-anything": {
@@ -2960,19 +2960,19 @@
       }
     },
     "langbot-app/LangBot": {
-      "readme_sha": "286629ab69bbaabac780f36566e982919671a2c1",
+      "readme_sha": "24c5f0f9585fbceb2ac12fe8320889d16707c582",
       "model": "deepseek-v4-pro",
-      "analyzed_at": "2026-12-14T10:40:30.685020+00:00",
+      "analyzed_at": "2026-12-21T02:00:27.657737+00:00",
       "analysis": {
-        "summary_zh": "LangBot是将AI助手集成到多个聊天平台的开源框架。",
-        "application": "部署AI机器人到Slack、Discord、Telegram、微信等平台，支持社区管理、团队协作、任务自动化和客户服务。",
+        "summary_zh": "开源多平台 AI 聊天机器人框架，支持接入多种大模型和插件。",
+        "application": "将 AI 助手集成到 Slack、Discord、微信、QQ 等聊天平台，用于社区管理、团队协作、自动化任务和客服问答。",
         "use_cases": [
-          "社区问答与管理",
-          "团队知识搜索与总结",
-          "定时提醒与工作流自动化",
-          "客服FAQ解答"
+          "社区管理",
+          "团队协作",
+          "自动化任务",
+          "客服问答"
         ],
-        "target_users": "社区运营者、开发团队、客服人员"
+        "target_users": "开发者、社区运营、企业团队和客服人员。"
       }
     },
     "PurpleDoubleD/locally-uncensored": {
@@ -3072,19 +3072,19 @@
       }
     },
     "51bodila/all-uncensored-ai": {
-      "readme_sha": "c0cdadb803858767055acc7cd2cfed9f13c7f3b3",
+      "readme_sha": "8e74d96c4bf1979ce391b21a717b8dee0cd92b70",
       "model": "deepseek-v4-pro",
-      "analyzed_at": "2026-12-14T10:41:22.919005+00:00",
+      "analyzed_at": "2026-12-21T02:00:51.716289+00:00",
       "analysis": {
-        "summary_zh": "一键部署本地无审查AI模型的命令行工具",
-        "application": "自动检测硬件，选择无审查模型，安装并调优Ollama，支持终端聊天",
+        "summary_zh": "一键部署本地未审查AI，自动选模安装调优",
+        "application": "命令行工具，检测硬件后从排名模型中选择未审查或原始模型，自动安装Ollama、调整上下文长度并测试性能",
         "use_cases": [
-          "本地私有AI聊天",
-          "无内容过滤的研究",
-          "离线模型部署",
-          "硬件适配模型选择"
+          "本地运行未审查语言模型",
+          "自动选择适合硬件的模型",
+          "拒绝问题测试",
+          "手机端部署指南"
         ],
-        "target_users": "需要隐私和自由聊天的技术用户"
+        "target_users": "追求离线隐私的AI用户和开发者"
       }
     },
     "Misakago/banana-live2d-studio": {
@@ -3101,6 +3101,86 @@
           "离线HTML卡片导出"
         ],
         "target_users": "VTuber、动画师、虚拟角色创作者"
+      }
+    },
+    "shanraisshan/claude-code-best-practice": {
+      "readme_sha": "8ef223194f80f56d6d46d6d003f410f13080d4a2",
+      "model": "deepseek-v4-pro",
+      "analyzed_at": "2026-12-21T02:00:09.471497+00:00",
+      "analysis": {
+        "summary_zh": "Claude Code 最佳实践与智能体工程指南",
+        "application": "提供 Claude Code 的智能体、命令、技能、工作流等配置和最佳实践，帮助开发者从 vibe coding 转向 agentic engineering。",
+        "use_cases": [
+          "配置 Claude Code 智能体与命令",
+          "设计编排工作流",
+          "管理上下文与记忆",
+          "集成 MCP 服务器与插件"
+        ],
+        "target_users": "Claude Code 开发者与智能体工程实践者"
+      }
+    },
+    "Leonxlnx/cinetic": {
+      "readme_sha": "1a61ba4c23b157a970fbf8c444430a16fbc861a3",
+      "model": "deepseek-v4-pro",
+      "analyzed_at": "2026-12-21T02:00:13.719969+00:00",
+      "analysis": {
+        "summary_zh": "Cinetic 是一个为编程智能体设计的动态设计技能，可制作发布影片和动态图形。",
+        "application": "通过 Cinetic Studio 辅助编程智能体编写脚本、制作动画、配乐剪辑并检查导出，生成可编辑的影片代码。",
+        "use_cases": [
+          "发布影片制作",
+          "功能演示",
+          "产品更新",
+          "解说视频"
+        ],
+        "target_users": "使用编程智能体的开发者、设计师和内容创作者"
+      }
+    },
+    "abhinavxd/libredesk": {
+      "readme_sha": "62141b5bf6ab80d58eba9a952d1099036d0b6066",
+      "model": "deepseek-v4-pro",
+      "analyzed_at": "2026-12-21T02:00:20.441620+00:00",
+      "analysis": {
+        "summary_zh": "开源自托管客服支持软件，单个二进制文件，集成邮件、实时聊天和WhatsApp。",
+        "application": "提供共享收件箱、帮助中心、AI助手、自动化工作流、SLA管理、CSAT分析等功能，支持多渠道客户支持。",
+        "use_cases": [
+          "多渠道客户支持",
+          "实时聊天",
+          "知识库与AI助手",
+          "工单与SLA管理"
+        ],
+        "target_users": "中小型企业、支持团队、自托管需求者"
+      }
+    },
+    "walidboulanouar/freefall": {
+      "readme_sha": "a096ebddc5aa9cfca635ef5cdbed8aa42440c15b",
+      "model": "deepseek-v4-pro",
+      "analyzed_at": "2026-12-21T02:00:48.410492+00:00",
+      "analysis": {
+        "summary_zh": "开源语音与屏幕AI代理，可替代OpenAI Skydive，支持多模型。",
+        "application": "通过语音或文字指令控制电脑，屏幕流与语音实时分析，边说话边执行操作。",
+        "use_cases": [
+          "语音操控桌面应用",
+          "自动化重复任务",
+          "无障碍辅助操作",
+          "本地模型驱动代理"
+        ],
+        "target_users": "macOS用户（Windows/Linux预览）、开发者、AI爱好者"
+      }
+    },
+    "saadkamal/opensky": {
+      "readme_sha": "d96dc392e18b67ddb69fca67d288580bef5ddfd1",
+      "model": "deepseek-v4-pro",
+      "analyzed_at": "2026-12-21T02:00:55.154332+00:00",
+      "analysis": {
+        "summary_zh": "开源 AI 桌面代理，支持语音/文本控制电脑操作。",
+        "application": "通过语音或文本指令，自动执行打开应用、点击、滚动、输入等桌面任务，可运行本地模型。",
+        "use_cases": [
+          "语音控制桌面",
+          "自动化重复操作",
+          "离线 AI 助手",
+          "多语言交互"
+        ],
+        "target_users": "希望用 AI 自动化桌面操作的普通用户和开发者"
       }
     }
   }
