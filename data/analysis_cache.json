@@ -225,19 +225,19 @@
       }
     },
     "HKUDS/Vibe-Trading": {
-      "readme_sha": "249e42747a9db300bf52338e89d11e8b734e820d",
+      "readme_sha": "3d43c5b0b9b903ace82f90ba53ae0aefaaa441a0",
       "model": "deepseek-v4-pro",
-      "analyzed_at": "2026-07-20T04:35:55.492991+00:00",
+      "analyzed_at": "2026-12-28T02:47:57.501026+00:00",
       "analysis": {
-        "summary_zh": "开源 AI 交易助手，支持策略开发、回测与实盘。",
-        "application": "提供命令行工具和 Web 界面，集成因子分析、新闻数据、多代理框架，用于自动化量化交易与回测。",
+        "summary_zh": "Vibe-Trading 是一个个人交易智能体，一条命令赋予全面交易能力",
+        "application": "基于多智能体和LLM的算法交易平台，支持回测、实时交易、量化研究，提供API和MCP接口",
         "use_cases": [
-          "策略开发与回测",
-          "多因子分析",
-          "自动化交易执行",
-          "市场新闻监控"
+          "自动化交易策略",
+          "量化研究与回测",
+          "投资想法验证",
+          "个人交易助手"
         ],
-        "target_users": "量化交易开发者、金融数据工程师"
+        "target_users": "量化交易者、金融科技开发者、研究人员"
       }
     },
     "Forsy-AI/agent-apprenticeship": {
@@ -1552,19 +1552,19 @@
       }
     },
     "debpalash/VoiceStudio": {
-      "readme_sha": "4a5bba2cdce69ad77f84e5c7dc088a2baaef6b45",
+      "readme_sha": "b456849d59008879de3e740812c527c1c41dcbe0",
       "model": "deepseek-v4-pro",
-      "analyzed_at": "2026-12-21T02:00:44.485867+00:00",
+      "analyzed_at": "2026-12-28T02:48:15.905791+00:00",
       "analysis": {
-        "summary_zh": "VoiceStudio是本地运行的开源AI语音工作室，支持克隆、配音、转写等。",
-        "application": "提供语音克隆、语音设计、视频配音、听写、转录及有声书制作，支持646种语言，完全本地运行。",
+        "summary_zh": "VoiceStudio 是开源的本地 AI 语音工作室，支持 646 种语言的克隆、设计、配音等功能。",
+        "application": "在本地设备运行，无需联网，提供语音克隆、设计、视频配音、听写、转录和有声书制作。",
         "use_cases": [
           "语音克隆",
           "视频配音",
-          "语音转文字",
-          "有声书制作"
+          "语音设计",
+          "转录听写"
         ],
-        "target_users": "需要本地AI语音处理的内容创作者和开发者"
+        "target_users": "需要本地语音处理的开发者、内容创作者和隐私敏感用户"
       }
     },
     "ChromeDevTools/chrome-devtools-mcp": {
@@ -2416,19 +2416,19 @@
       }
     },
     "ccch1mneyyy/dsh-Go": {
-      "readme_sha": "bf06a337f991217e0e44a19d21fa1902eb8d7827",
+      "readme_sha": "e046a0d8019521b09c2c7de4913706423ca5cfcd",
       "model": "deepseek-v4-pro",
-      "analyzed_at": "2026-12-21T02:00:34.692514+00:00",
+      "analyzed_at": "2026-12-28T02:48:01.668166+00:00",
       "analysis": {
-        "summary_zh": "DeepSeek Harness手机客户端，支持多智能体与跨设备控制。",
-        "application": "在手机或桌面端管理DeepSeek Harness及Claude Code等智能体，支持本地运行、SSH遥控电脑、多代理协作。",
+        "summary_zh": "手机端多AI编码代理客户端，支持DSH等。",
+        "application": "在手机或桌面端统一聊天界面使用DeepSeek Harness、Claude Code等多种编码代理，通过SSH遥控电脑。",
         "use_cases": [
-          "移动编码代理",
-          "跨设备智能体协作",
-          "远程SSH控制电脑",
-          "多AI代理集成聊天"
+          "移动端编码代理",
+          "多代理协作",
+          "远程控制电脑",
+          "AI伴侣互动"
         ],
-        "target_users": "开发者、AI爱好者、需要远程编程的用户。"
+        "target_users": "需要在移动端管理AI编码代理的开发者"
       }
     },
     "wangzan101/Mika": {
@@ -2800,19 +2800,19 @@
       }
     },
     "BaaRai/ARTEX": {
-      "readme_sha": "612e9b8678bbd33acc26c7fc2ef5ffb4299205cf",
+      "readme_sha": "85cdaae9b45095823d1961cd2111daa279dd1643",
       "model": "deepseek-v4-pro",
-      "analyzed_at": "2026-12-21T02:00:38.780133+00:00",
+      "analyzed_at": "2026-12-28T02:48:10.413763+00:00",
       "analysis": {
-        "summary_zh": "AI 自主渗透测试系统，自托管、模型无关，证据链发现。",
-        "application": "通过多智能体规划与执行真实渗透测试工具，自动探索目标、生成带证据的发现，并支持人机审批和预算控制。",
+        "summary_zh": "AI驱动的自主渗透测试平台，自托管、证据留痕。",
+        "application": "多智能体规划并执行渗透测试，使用真实工具，记录HTTP流量作为证据，支持人工审批与范围控制。",
         "use_cases": [
-          "自动化安全评估",
+          "自动化渗透测试",
           "红队演练",
           "漏洞赏金辅助",
-          "内部渗透测试"
+          "安全评估"
         ],
-        "target_users": "安全团队、渗透测试人员、红队成员"
+        "target_users": "安全研究人员、渗透测试人员、红队成员"
       }
     },
     "EL4CTEO/fast-anything": {
@@ -3120,19 +3120,19 @@
       }
     },
     "Leonxlnx/cinetic": {
-      "readme_sha": "1a61ba4c23b157a970fbf8c444430a16fbc861a3",
+      "readme_sha": "690f3e1e4d26ee53d61e71c1e2e9628b2f651025",
       "model": "deepseek-v4-pro",
-      "analyzed_at": "2026-12-21T02:00:13.719969+00:00",
+      "analyzed_at": "2026-12-28T02:47:46.128195+00:00",
       "analysis": {
-        "summary_zh": "Cinetic 是一个为编程智能体设计的动态设计技能，可制作发布影片和动态图形。",
-        "application": "通过 Cinetic Studio 辅助编程智能体编写脚本、制作动画、配乐剪辑并检查导出，生成可编辑的影片代码。",
+        "summary_zh": "为编程代理设计的动态设计技能，用于生成电影级发布视频。",
+        "application": "编程代理根据用户简报自动编写脚本、动画、剪辑并导出发布或演示视频，提供可编辑代码。",
         "use_cases": [
-          "发布影片制作",
-          "功能演示",
-          "产品更新",
-          "解说视频"
+          "产品发布视频",
+          "功能演示动画",
+          "产品更新说明",
+          "解释视频制作"
         ],
-        "target_users": "使用编程智能体的开发者、设计师和内容创作者"
+        "target_users": "使用编程代理的内容创作者和开发者"
       }
     },
     "abhinavxd/libredesk": {
@@ -3152,35 +3152,115 @@
       }
     },
     "walidboulanouar/freefall": {
-      "readme_sha": "a096ebddc5aa9cfca635ef5cdbed8aa42440c15b",
+      "readme_sha": "b4a56b2fcce8423ff0aa4745585ba43b44c933d1",
       "model": "deepseek-v4-pro",
-      "analyzed_at": "2026-12-21T02:00:48.410492+00:00",
+      "analyzed_at": "2026-12-28T02:48:06.244509+00:00",
       "analysis": {
-        "summary_zh": "开源语音与屏幕AI代理，可替代OpenAI Skydive，支持多模型。",
-        "application": "通过语音或文字指令控制电脑，屏幕流与语音实时分析，边说话边执行操作。",
+        "summary_zh": "开源语音与屏幕代理，替代OpenAI Skydive，支持多模型。",
+        "application": "语音控制电脑操作，屏幕流式分析并自动执行点击等任务，支持任意LLM。",
         "use_cases": [
-          "语音操控桌面应用",
-          "自动化重复任务",
-          "无障碍辅助操作",
-          "本地模型驱动代理"
+          "语音操控macOS",
+          "屏幕操作自动化",
+          "多AI模型切换",
+          "本地模型部署"
         ],
-        "target_users": "macOS用户（Windows/Linux预览）、开发者、AI爱好者"
+        "target_users": "macOS用户及自动化爱好者"
       }
     },
     "saadkamal/opensky": {
-      "readme_sha": "d96dc392e18b67ddb69fca67d288580bef5ddfd1",
+      "readme_sha": "8d9df949664b3b87e178486bd8a4dfbec61020da",
       "model": "deepseek-v4-pro",
-      "analyzed_at": "2026-12-21T02:00:55.154332+00:00",
+      "analyzed_at": "2026-12-28T02:48:24.349271+00:00",
       "analysis": {
-        "summary_zh": "开源 AI 桌面代理，支持语音/文本控制电脑操作。",
-        "application": "通过语音或文本指令，自动执行打开应用、点击、滚动、输入等桌面任务，可运行本地模型。",
+        "summary_zh": "开源桌面AI代理，跨平台语音/文本控制电脑",
+        "application": "通过语音或文本指令控制桌面，可打开应用、点击、滚动、输入，支持ChatGPT、Gemini Live或离线运行",
         "use_cases": [
-          "语音控制桌面",
-          "自动化重复操作",
-          "离线 AI 助手",
-          "多语言交互"
+          "语音购物助手",
+          "桌面自动化操作",
+          "离线本地AI控制",
+          "多语言语音交互"
         ],
-        "target_users": "希望用 AI 自动化桌面操作的普通用户和开发者"
+        "target_users": "希望用AI控制电脑的普通用户和开发者"
+      }
+    },
+    "Thysrael/Horizon": {
+      "readme_sha": "aa20b9427c6aa0b1384af742c88a3c25beffa95a",
+      "model": "deepseek-v4-pro",
+      "analyzed_at": "2026-12-28T02:47:49.742498+00:00",
+      "analysis": {
+        "summary_zh": "AI驱动的个人新闻雷达，每日生成中英双语简报。",
+        "application": "聚合新闻源，利用LLM生成中英文每日简报，支持飞书机器人、Webhook和MCP。",
+        "use_cases": [
+          "每日新闻聚合",
+          "多语言简报生成",
+          "飞书通知推送",
+          "个人助理集成"
+        ],
+        "target_users": "需要自动化新闻摘要的个人或团队"
+      }
+    },
+    "kalil0321/reverse-api-engineer": {
+      "readme_sha": "5cf4478fd8ab48b39a89275b0d8698c578cea820",
+      "model": "deepseek-v4-pro",
+      "analyzed_at": "2026-12-28T02:47:53.470641+00:00",
+      "analysis": {
+        "summary_zh": "逆向工程网站为类型化API客户端的工具",
+        "application": "分析网站网络请求，自动生成目标语言的API客户端代码，并与Claude Code等AI代理集成。",
+        "use_cases": [
+          "将无API网站转化为可编程接口",
+          "自动化生成API客户端",
+          "与AI编程代理协作",
+          "快速获取网站数据"
+        ],
+        "target_users": "需要从网站提取数据的开发者"
+      }
+    },
+    "PopostAI/popost": {
+      "readme_sha": "10bf84c6a1b2351475e0f7c7dfea1aa8c4aed5d7",
+      "model": "deepseek-v4-pro",
+      "analyzed_at": "2026-12-28T02:48:19.559526+00:00",
+      "analysis": {
+        "summary_zh": "Popost 是一个开源 AI 工具，可将社交媒体链接重制为可编辑的视频和图片帖子。",
+        "application": "粘贴 TikTok、Instagram、YouTube 等平台链接，使用 AI 智能体重制病毒式视频和轮播图，支持 200+ 模板。",
+        "use_cases": [
+          "重制病毒式社交媒体视频",
+          "生成可编辑的轮播图帖子",
+          "跨平台内容再利用",
+          "自动化视频和图像编辑"
+        ],
+        "target_users": "内容创作者、社交媒体运营者、营销人员"
+      }
+    },
+    "yetone/alma": {
+      "readme_sha": "cee35bdb617857153c3c176ffd6b8ee7282476b2",
+      "model": "deepseek-v4-pro",
+      "analyzed_at": "2026-12-28T02:48:28.188414+00:00",
+      "analysis": {
+        "summary_zh": "AI智能体管理和控制平台，支持多设备。",
+        "application": "集中管理Claude Code、Codex等AI智能体，提供跨平台GUI客户端，支持聊天、提醒和远程响应。",
+        "use_cases": [
+          "管理多个AI智能体",
+          "接收智能体通知",
+          "跨设备远程控制",
+          "构建个性化AI助手"
+        ],
+        "target_users": "开发者和AI爱好者，需协调多个AI智能体。"
+      }
+    },
+    "Bndrwe/bob": {
+      "readme_sha": "ecbe06ef439b68e013e12312b805e980014f4334",
+      "model": "deepseek-v4-pro",
+      "analyzed_at": "2026-12-28T02:48:32.585419+00:00",
+      "analysis": {
+        "summary_zh": "Bob 是一个面向 AI 代理的轻量级 3D 建模、光照和渲染引擎，单文件无依赖。",
+        "application": "为 AI 代理提供生成 3D 模型、图像和动画的脚本语言，支持 MCP 协议，可输出多种格式。",
+        "use_cases": [
+          "AI 代理生成 3D 模型",
+          "产品渲染",
+          "快速原型设计",
+          "3D 打印模型生成"
+        ],
+        "target_users": "AI 代理开发者、3D 设计师、CAD 用户"
       }
     }
   }
